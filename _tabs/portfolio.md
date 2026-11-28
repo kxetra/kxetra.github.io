@@ -14,6 +14,6 @@ order: 2
 | 항목 | 내용 |
 | --- | --- |
 | 결과 | PR-AUC: City 0.382 → 0.504, Resort 0.353 → 0.577 |
-| 내가 한 일 | 누수 방지 전처리, 탐색 분석, 통계 검정 제안·실시, Resort 최종 모델 |
+| 내가 한 일 | PM, 단계별 검증(평가 데이터 분리·누수 차단), 탐색 분석, 통계 검정 제안, Resort 통합 모델(모델 E) 제안·최종 채택, 발표 자료 편집 |
 | 사용 도구 | 파이썬, 판다스, 라이트지비엠(LightGBM), 캣부스트(CatBoost), 통계 검정 |
 | 자료 | [글 읽기](/posts/hotel-cancellation/) · [저장소 보기](https://github.com/kxetra/ai-data-intelligence-works-public/tree/main/projects/project01-hotel-california) |
