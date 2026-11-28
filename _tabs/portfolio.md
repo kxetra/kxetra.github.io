@@ -1,0 +1,19 @@
+---
+icon: fas fa-briefcase
+order: 2
+---
+
+> 과정이 진행되며 더해집니다.
+
+## AI 데이터 인텔리전스
+
+### 프로젝트 1 · 호텔 예약 취소 분석
+
+예약 순간의 정보로 취소 위험을 줄 세워, 같은 연락 수로 연간 취소 손님을 900명 이상 더 찾아냅니다.
+
+| 항목 | 내용 |
+| --- | --- |
+| 결과 | PR-AUC: City 0.382 → 0.504, Resort 0.353 → 0.577 |
+| 내가 한 일 | 누수 방지 전처리, 탐색 분석, 통계 검정 제안·실시, Resort 최종 모델 |
+| 사용 도구 | 파이썬, 판다스, 라이트지비엠(LightGBM), 캣부스트(CatBoost), 통계 검정 |
+| 자료 | [저장소 보기](https://github.com/kxetra/ai-data-intelligence-works-public/tree/main/projects/project01-hotel-california) |
