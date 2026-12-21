@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="186.735pt" viewBox="0 0 864 186.735" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="225.21pt" viewBox="0 0 864 225.21" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T06:52:36.749921</dc:date>
+    <dc:date>2026-12-21T07:12:23.925908</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -21,8 +21,8 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 186.735 
-L 864 186.735 
+   <path d="M 0 225.21 
+L 864 225.21 
 L 864 0 
 L 0 0 
 z
@@ -30,21 +30,21 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 45.36 132.735 
-L 818.64 132.735 
-Q 831.6 132.735 831.6 119.775 
+    <path d="M 45.36 171.21 
+L 818.64 171.21 
+Q 831.6 171.21 831.6 158.25 
 L 831.6 39.96 
 Q 831.6 27 818.64 27 
 L 45.36 27 
 Q 32.4 27 32.4 39.96 
-L 32.4 119.775 
-Q 32.4 132.735 45.36 132.735 
+L 32.4 158.25 
+Q 32.4 171.21 45.36 171.21 
 z
-" clip-path="url(#p9c07be1316)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pf8b555cddd)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 한 줄 정리 -->
-    <g style="fill: #ffffff" transform="translate(51.3 65.82) scale(0.165 -0.165)">
+    <g style="fill: #ffffff" transform="translate(51.3 68.02) scale(0.19 -0.19)">
      <defs>
       <path id="NotoSansCJKkr-Bold-e357" d="M 2003 3859 
 C 1152 3859 544 3392 544 2720 
@@ -193,8 +193,8 @@ z
     </g>
    </g>
    <g id="text_2">
-    <!-- 누가 쿠폰을 받았는지는 데이터가 알려 주고, 쿠폰 캠페인 효과는 실험이 알려 준다. -->
-    <g style="fill: #ffffff" transform="translate(51.3 98.535) scale(0.21 -0.21)">
+    <!-- 누가 쿠폰을 받았는지는 데이터가 알려 주고, 쿠폰 캠페인 효과는 실험이 알려 -->
+    <g style="fill: #ffffff" transform="translate(51.3 104.55) scale(0.24 -0.24)">
      <defs>
       <path id="NotoSansCJKkr-Bold-bfff" d="M 928 5094 
 L 928 2842 
@@ -894,6 +894,55 @@ L 2432 5408
 L 1587 5408 
 z
 " transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#NotoSansCJKkr-Bold-bfff"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-b9fb" transform="translate(92 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(184 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-dddb" transform="translate(206.703125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-e1eb" transform="translate(298.703125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-d53f" transform="translate(390.703125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(482.703125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-ca16" transform="translate(505.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-d353" transform="translate(597.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-c08f" transform="translate(689.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-d7bb" transform="translate(781.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-c08f" transform="translate(873.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(965.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-c16b" transform="translate(988.109375 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-d56f" transform="translate(1080.109375 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-df2b" transform="translate(1172.109375 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-b9fb" transform="translate(1264.109375 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(1356.109375 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-d347" transform="translate(1378.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-c61f" transform="translate(1470.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(1562.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-d6f7" transform="translate(1585.515625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-badb" transform="translate(1677.515625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-d" transform="translate(1769.515625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(1802.015625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-dddb" transform="translate(1824.71875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-e1eb" transform="translate(1916.71875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(2008.71875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-dc9b" transform="translate(2031.421875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-e193" transform="translate(2123.421875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-d573" transform="translate(2215.421875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(2307.421875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-e4a3" transform="translate(2330.125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-baf7" transform="translate(2422.125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-c08f" transform="translate(2514.125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(2606.125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-d0df" transform="translate(2628.828125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-e3d3" transform="translate(2720.828125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-d56f" transform="translate(2812.828125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(2904.828125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-d347" transform="translate(2927.53125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-c61f" transform="translate(3019.53125 0)"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- 준다. -->
+    <g style="fill: #ffffff" transform="translate(51.3 135.75) scale(0.24 -0.24)">
+     <defs>
       <path id="NotoSansCJKkr-Bold-d6fb" d="M 749 5107 
 L 749 4435 
 L 2336 4435 
@@ -956,59 +1005,16 @@ C 454 179 704 -90 1043 -90
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#NotoSansCJKkr-Bold-bfff"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-b9fb" transform="translate(92 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(184 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-dddb" transform="translate(206.703125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-e1eb" transform="translate(298.703125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-d53f" transform="translate(390.703125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(482.703125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-ca16" transform="translate(505.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-d353" transform="translate(597.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-c08f" transform="translate(689.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-d7bb" transform="translate(781.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-c08f" transform="translate(873.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(965.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-c16b" transform="translate(988.109375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-d56f" transform="translate(1080.109375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-df2b" transform="translate(1172.109375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-b9fb" transform="translate(1264.109375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(1356.109375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-d347" transform="translate(1378.8125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-c61f" transform="translate(1470.8125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(1562.8125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-d6f7" transform="translate(1585.515625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-badb" transform="translate(1677.515625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-d" transform="translate(1769.515625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(1802.015625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-dddb" transform="translate(1824.71875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-e1eb" transform="translate(1916.71875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(2008.71875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-dc9b" transform="translate(2031.421875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-e193" transform="translate(2123.421875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-d573" transform="translate(2215.421875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(2307.421875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-e4a3" transform="translate(2330.125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-baf7" transform="translate(2422.125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-c08f" transform="translate(2514.125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(2606.125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-d0df" transform="translate(2628.828125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-e3d3" transform="translate(2720.828125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-d56f" transform="translate(2812.828125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(2904.828125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-d347" transform="translate(2927.53125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-c61f" transform="translate(3019.53125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(3111.53125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-d6fb" transform="translate(3134.234375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-c0df" transform="translate(3226.234375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-f" transform="translate(3318.234375 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-d6fb"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-c0df" transform="translate(92 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-f" transform="translate(184 0)"/>
     </g>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p9c07be1316">
-   <rect x="0" y="0" width="864" height="186.735"/>
+  <clipPath id="pf8b555cddd">
+   <rect x="0" y="0" width="864" height="225.21"/>
   </clipPath>
  </defs>
 </svg>

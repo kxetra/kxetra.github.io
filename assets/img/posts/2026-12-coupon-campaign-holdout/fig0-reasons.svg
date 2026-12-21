@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="332.725pt" viewBox="0 0 864 332.725" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="388.51pt" viewBox="0 0 864 388.51" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T06:52:34.440181</dc:date>
+    <dc:date>2026-12-21T07:12:21.661438</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -21,8 +21,8 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 332.725 
-L 864 332.725 
+   <path d="M 0 388.51 
+L 864 388.51 
 L 864 0 
 L 0 0 
 z
@@ -30,47 +30,47 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 45.36 289.525 
-L 273.24 289.525 
-Q 286.2 289.525 286.2 276.565 
-L 286.2 133.51 
-Q 286.2 120.55 273.24 120.55 
-L 45.36 120.55 
-Q 32.4 120.55 32.4 133.51 
-L 32.4 276.565 
-Q 32.4 289.525 45.36 289.525 
+    <path d="M 45.36 345.31 
+L 273.24 345.31 
+Q 286.2 345.31 286.2 332.35 
+L 286.2 139.66 
+Q 286.2 126.7 273.24 126.7 
+L 45.36 126.7 
+Q 32.4 126.7 32.4 139.66 
+L 32.4 332.35 
+Q 32.4 345.31 45.36 345.31 
 z
-" clip-path="url(#pe90f8ec16c)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pbb948fafc4)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 318.06 289.525 
-L 545.94 289.525 
-Q 558.9 289.525 558.9 276.565 
-L 558.9 133.51 
-Q 558.9 120.55 545.94 120.55 
-L 318.06 120.55 
-Q 305.1 120.55 305.1 133.51 
-L 305.1 276.565 
-Q 305.1 289.525 318.06 289.525 
+    <path d="M 318.06 345.31 
+L 545.94 345.31 
+Q 558.9 345.31 558.9 332.35 
+L 558.9 139.66 
+Q 558.9 126.7 545.94 126.7 
+L 318.06 126.7 
+Q 305.1 126.7 305.1 139.66 
+L 305.1 332.35 
+Q 305.1 345.31 318.06 345.31 
 z
-" clip-path="url(#pe90f8ec16c)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pbb948fafc4)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 590.76 289.525 
-L 818.64 289.525 
-Q 831.6 289.525 831.6 276.565 
-L 831.6 133.51 
-Q 831.6 120.55 818.64 120.55 
-L 590.76 120.55 
-Q 577.8 120.55 577.8 133.51 
-L 577.8 276.565 
-Q 577.8 289.525 590.76 289.525 
+    <path d="M 590.76 345.31 
+L 818.64 345.31 
+Q 831.6 345.31 831.6 332.35 
+L 831.6 139.66 
+Q 831.6 126.7 818.64 126.7 
+L 590.76 126.7 
+Q 577.8 126.7 577.8 139.66 
+L 577.8 332.35 
+Q 577.8 345.31 590.76 345.31 
 z
-" clip-path="url(#pe90f8ec16c)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pbb948fafc4)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 쿠폰 캠페인 효과를 확인하지 못하게 만든 3가지 -->
-    <g style="fill: #2e1a5c" transform="translate(32.4 49) scale(0.25 -0.25)">
+    <g style="fill: #2e1a5c" transform="translate(32.4 51.64) scale(0.28 -0.28)">
      <defs>
       <path id="NotoSansCJKkr-Bold-dddb" d="M 262 2227 
 L 262 1542 
@@ -622,7 +622,7 @@ z
    </g>
    <g id="text_2">
     <!-- 세 숫자가 곧 다음 캠페인에서 고칠 세 가지다 -->
-    <g style="fill: #6e6e7c" transform="translate(32.4 83.94) scale(0.155 -0.155)">
+    <g style="fill: #6e6e7c" transform="translate(32.4 89.16) scale(0.17 -0.17)">
      <defs>
       <path id="NotoSansCJKkr-Regular-cf33" d="M 4730 5293 
 L 4730 -499 
@@ -1079,7 +1079,7 @@ z
    </g>
    <g id="text_3">
     <!-- 첫째, 출발선이 달랐다 -->
-    <g style="fill: #1e1a2b" transform="translate(51.3 159.37) scale(0.165 -0.165)">
+    <g style="fill: #1e1a2b" transform="translate(51.3 167.72) scale(0.19 -0.19)">
      <defs>
       <path id="NotoSansCJKkr-Bold-daa6" d="M 1587 5376 
 L 1587 4762 
@@ -1424,7 +1424,7 @@ z
    </g>
    <g id="text_4">
     <!-- 25개 캠페인 모두 -->
-    <g style="fill: #4b2c8a" transform="translate(51.3 192.085) scale(0.21 -0.21)">
+    <g style="fill: #4b2c8a" transform="translate(51.3 204.25) scale(0.24 -0.24)">
      <defs>
       <path id="NotoSansCJKkr-Bold-13" d="M 275 0 
 L 3450 0 
@@ -1538,8 +1538,8 @@ z
     </g>
    </g>
    <g id="text_5">
-    <!-- 받은 가구가 캠페인 전부터 더 많이 -->
-    <g style="fill: #1e1a2b" transform="translate(51.3 219.353) scale(0.136 -0.136)">
+    <!-- 받은 가구가 캠페인 전부터 더 -->
+    <g style="fill: #1e1a2b" transform="translate(51.3 234.89) scale(0.16 -0.16)">
      <defs>
       <path id="NotoSansCJKkr-Regular-ca16" d="M 557 4966 
 L 557 2266 
@@ -1734,6 +1734,29 @@ L 4557 3194
 L 2899 3194 
 z
 " transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#NotoSansCJKkr-Regular-ca16"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d53b" transform="translate(92 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(184 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-b9fb" transform="translate(206.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-bb67" transform="translate(298.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-b9fb" transform="translate(390.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(482.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-dc9b" transform="translate(504.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-e193" transform="translate(596.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d573" transform="translate(688.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(780.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d5ff" transform="translate(803.21875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-cb7b" transform="translate(895.21875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-df2b" transform="translate(987.21875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(1079.21875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-c14f" transform="translate(1101.625 0)"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <!-- 많이 샀다. 원래 높던 수준이 -->
+    <g style="fill: #1e1a2b" transform="translate(51.3 259.69) scale(0.16 -0.16)">
+     <defs>
       <path id="NotoSansCJKkr-Regular-c7c9" d="M 557 4909 
 L 557 2547 
 L 3219 2547 
@@ -1807,32 +1830,6 @@ C 1434 1280 1043 1888 1043 2829
 C 1043 3763 1434 4371 2003 4371 
 z
 " transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#NotoSansCJKkr-Regular-ca16"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d53b" transform="translate(92 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(184 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-b9fb" transform="translate(206.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-bb67" transform="translate(298.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-b9fb" transform="translate(390.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(482.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-dc9b" transform="translate(504.8125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-e193" transform="translate(596.8125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d573" transform="translate(688.8125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(780.8125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d5ff" transform="translate(803.21875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-cb7b" transform="translate(895.21875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-df2b" transform="translate(987.21875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(1079.21875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-c14f" transform="translate(1101.625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(1193.625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-c7c9" transform="translate(1216.03125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d56f" transform="translate(1308.03125 0)"/>
-    </g>
-   </g>
-   <g id="text_6">
-    <!-- 샀다. 원래 높던 수준이 제자리로 -->
-    <g style="fill: #1e1a2b" transform="translate(51.3 240.433) scale(0.136 -0.136)">
-     <defs>
       <path id="NotoSansCJKkr-Regular-cebb" d="M 1734 4998 
 L 1734 4416 
 C 1734 3552 1165 2797 282 2483 
@@ -2072,6 +2069,29 @@ L 1510 1274
 L 979 1274 
 z
 " transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#NotoSansCJKkr-Regular-c7c9"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d56f" transform="translate(92 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(184 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-cebb" transform="translate(206.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-c0df" transform="translate(298.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-f" transform="translate(390.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(418.203125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d4cb" transform="translate(440.609375 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-c593" transform="translate(532.609375 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(624.609375 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-bf8d" transform="translate(647.015625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-c153" transform="translate(739.015625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(831.015625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d013" transform="translate(853.421875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d6fb" transform="translate(945.421875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d56f" transform="translate(1037.421875 0)"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <!-- 제자리로 돌아온 것과 쿠폰 몫을 -->
+    <g style="fill: #1e1a2b" transform="translate(51.3 284.49) scale(0.16 -0.16)">
+     <defs>
       <path id="NotoSansCJKkr-Regular-d617" d="M 4723 5293 
 L 4723 -499 
 L 5229 -499 
@@ -2150,31 +2170,6 @@ L 973 3533
 L 973 2176 
 z
 " transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#NotoSansCJKkr-Regular-cebb"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-c0df" transform="translate(92 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-f" transform="translate(184 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(211.796875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d4cb" transform="translate(234.203125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-c593" transform="translate(326.203125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(418.203125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-bf8d" transform="translate(440.609375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-c153" transform="translate(532.609375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(624.609375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d013" transform="translate(647.015625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d6fb" transform="translate(739.015625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d56f" transform="translate(831.015625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(923.015625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d617" transform="translate(945.421875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d58b" transform="translate(1037.421875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-c7a7" transform="translate(1129.421875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-c657" transform="translate(1221.421875 0)"/>
-    </g>
-   </g>
-   <g id="text_7">
-    <!-- 돌아온 것과 쿠폰 몫을 가를 수 없다. -->
-    <g style="fill: #1e1a2b" transform="translate(51.3 261.513) scale(0.136 -0.136)">
-     <defs>
       <path id="NotoSansCJKkr-Regular-c1c7" d="M 320 2778 
 L 320 2349 
 L 5549 2349 
@@ -2454,6 +2449,30 @@ L 966 960
 L 966 -19 
 z
 " transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#NotoSansCJKkr-Regular-d617"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d58b" transform="translate(92 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-c7a7" transform="translate(184 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-c657" transform="translate(276 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(368 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-c1c7" transform="translate(390.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d33f" transform="translate(482.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d423" transform="translate(574.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(666.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-ba7e" transform="translate(688.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-baf7" transform="translate(780.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(872.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-dddb" transform="translate(895.21875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-e1eb" transform="translate(987.21875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(1079.21875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-c8a6" transform="translate(1101.625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d53f" transform="translate(1193.625 0)"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <!-- 가를 수 없다. -->
+    <g style="fill: #1e1a2b" transform="translate(51.3 309.29) scale(0.16 -0.16)">
+     <defs>
       <path id="NotoSansCJKkr-Regular-c777" d="M 314 2605 
 L 314 2195 
 L 5562 2195 
@@ -2539,32 +2558,19 @@ L 4550 5293
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#NotoSansCJKkr-Regular-c1c7"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d33f" transform="translate(92 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d423" transform="translate(184 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(276 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-ba7e" transform="translate(298.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-baf7" transform="translate(390.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(482.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-dddb" transform="translate(504.8125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-e1eb" transform="translate(596.8125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(688.8125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-c8a6" transform="translate(711.21875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d53f" transform="translate(803.21875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(895.21875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-b9fb" transform="translate(917.625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-c777" transform="translate(1009.625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(1101.625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d013" transform="translate(1124.03125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(1216.03125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d3c1" transform="translate(1238.4375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-c0df" transform="translate(1330.4375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-f" transform="translate(1422.4375 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-b9fb"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-c777" transform="translate(92 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(184 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d013" transform="translate(206.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(298.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d3c1" transform="translate(320.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-c0df" transform="translate(412.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-f" transform="translate(504.8125 0)"/>
     </g>
    </g>
-   <g id="text_8">
+   <g id="text_9">
     <!-- 둘째, 중복해서 받았다 -->
-    <g style="fill: #1e1a2b" transform="translate(324 159.37) scale(0.165 -0.165)">
+    <g style="fill: #1e1a2b" transform="translate(324 167.72) scale(0.19 -0.19)">
      <defs>
       <path id="NotoSansCJKkr-Bold-c253" d="M 877 115 
 L 877 -525 
@@ -2819,9 +2825,9 @@ z
      <use xlink:href="#NotoSansCJKkr-Bold-c0df" transform="translate(813.90625 0)"/>
     </g>
    </g>
-   <g id="text_9">
-    <!-- 999 / 1,037가구 -->
-    <g style="fill: #4b2c8a" transform="translate(324 192.085) scale(0.21 -0.21)">
+   <g id="text_10">
+    <!-- 999 / -->
+    <g style="fill: #4b2c8a" transform="translate(324 204.25) scale(0.24 -0.24)">
      <defs>
       <path id="NotoSansCJKkr-Bold-1a" d="M 1632 -90 
 C 2573 -90 3450 685 3450 2477 
@@ -2848,6 +2854,18 @@ L 1683 5158
 L 90 -1158 
 z
 " transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#NotoSansCJKkr-Bold-1a"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-1a" transform="translate(59 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-1a" transform="translate(118 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(177 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-10" transform="translate(199.703125 0)"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- 1,037가구 -->
+    <g style="fill: #4b2c8a" transform="translate(324 235.45) scale(0.24 -0.24)">
+     <defs>
       <path id="NotoSansCJKkr-Bold-12" d="M 525 0 
 L 3373 0 
 L 3373 768 
@@ -2904,24 +2922,18 @@ L 262 2496
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#NotoSansCJKkr-Bold-1a"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1a" transform="translate(59 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1a" transform="translate(118 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(177 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-10" transform="translate(199.703125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-1" transform="translate(238.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-12" transform="translate(261.109375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-d" transform="translate(320.109375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-11" transform="translate(352.609375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-14" transform="translate(411.609375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-18" transform="translate(470.609375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-b9fb" transform="translate(529.609375 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-bb67" transform="translate(621.609375 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-12"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-d" transform="translate(59 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-11" transform="translate(91.5 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-14" transform="translate(150.5 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-18" transform="translate(209.5 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-b9fb" transform="translate(268.5 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-bb67" transform="translate(360.5 0)"/>
     </g>
    </g>
-   <g id="text_10">
-    <!-- 기간이 겹치면 매출 변화를 어느 캠페인 -->
-    <g style="fill: #1e1a2b" transform="translate(324 219.353) scale(0.136 -0.136)">
+   <g id="text_12">
+    <!-- 기간이 겹치면 매출 변화를 어느 -->
+    <g style="fill: #1e1a2b" transform="translate(324 266.09) scale(0.16 -0.16)">
      <defs>
       <path id="NotoSansCJKkr-Regular-bc2b" d="M 4538 5293 
 L 4538 -499 
@@ -3263,15 +3275,11 @@ z
      <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(1079.21875 0)"/>
      <use xlink:href="#NotoSansCJKkr-Regular-d3af" transform="translate(1101.625 0)"/>
      <use xlink:href="#NotoSansCJKkr-Regular-c08b" transform="translate(1193.625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(1285.625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-dc9b" transform="translate(1308.03125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-e193" transform="translate(1400.03125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d573" transform="translate(1492.03125 0)"/>
     </g>
    </g>
-   <g id="text_11">
-    <!-- 몫으로 셀지 정할 수 없다. -->
-    <g style="fill: #1e1a2b" transform="translate(324 240.433) scale(0.136 -0.136)">
+   <g id="text_13">
+    <!-- 캠페인 몫으로 셀지 정할 수 -->
+    <g style="fill: #1e1a2b" transform="translate(324 290.89) scale(0.16 -0.16)">
      <defs>
       <path id="NotoSansCJKkr-Regular-d537" d="M 2931 4922 
 C 1734 4922 832 4288 832 3328 
@@ -3422,26 +3430,34 @@ L 1779 5350
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#NotoSansCJKkr-Regular-c8a6"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d537" transform="translate(92 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-c657" transform="translate(184 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-dc9b"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-e193" transform="translate(92 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d573" transform="translate(184 0)"/>
      <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(276 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-cf3b" transform="translate(298.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d7bb" transform="translate(390.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(482.40625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d610" transform="translate(504.8125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-e35b" transform="translate(596.8125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(688.8125 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d013" transform="translate(711.21875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(803.21875 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-d3c1" transform="translate(825.625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-c0df" transform="translate(917.625 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Regular-f" transform="translate(1009.625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-c8a6" transform="translate(298.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d537" transform="translate(390.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-c657" transform="translate(482.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(574.40625 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-cf3b" transform="translate(596.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d7bb" transform="translate(688.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(780.8125 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d610" transform="translate(803.21875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-e35b" transform="translate(895.21875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-1" transform="translate(987.21875 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-d013" transform="translate(1009.625 0)"/>
     </g>
    </g>
-   <g id="text_12">
+   <g id="text_14">
+    <!-- 없다. -->
+    <g style="fill: #1e1a2b" transform="translate(324 315.69) scale(0.16 -0.16)">
+     <use xlink:href="#NotoSansCJKkr-Regular-d3c1"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-c0df" transform="translate(92 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Regular-f" transform="translate(184 0)"/>
+    </g>
+   </g>
+   <g id="text_15">
     <!-- 셋째, 받은 가구가 적었다 -->
-    <g style="fill: #1e1a2b" transform="translate(596.7 159.37) scale(0.165 -0.165)">
+    <g style="fill: #1e1a2b" transform="translate(596.7 167.72) scale(0.19 -0.19)">
      <defs>
       <path id="NotoSansCJKkr-Bold-cf46" d="M 4506 5357 
 L 4506 1338 
@@ -3596,9 +3612,9 @@ z
      <use xlink:href="#NotoSansCJKkr-Bold-c0df" transform="translate(928.609375 0)"/>
     </g>
    </g>
-   <g id="text_13">
+   <g id="text_16">
     <!-- 캠페인당 171가구 -->
-    <g style="fill: #4b2c8a" transform="translate(596.7 192.085) scale(0.21 -0.21)">
+    <g style="fill: #4b2c8a" transform="translate(596.7 204.25) scale(0.24 -0.24)">
      <defs>
       <path id="NotoSansCJKkr-Bold-c0f4" d="M 2989 1837 
 C 1766 1837 979 1382 979 634 
@@ -3647,9 +3663,9 @@ z
      <use xlink:href="#NotoSansCJKkr-Bold-bb67" transform="translate(659.703125 0)"/>
     </g>
    </g>
-   <g id="text_14">
+   <g id="text_17">
     <!-- 이 규모로는 ±8.93%보다 작은 -->
-    <g style="fill: #1e1a2b" transform="translate(596.7 219.353) scale(0.136 -0.136)">
+    <g style="fill: #1e1a2b" transform="translate(596.7 234.89) scale(0.16 -0.16)">
      <defs>
       <path id="NotoSansCJKkr-Regular-bbd7" d="M 320 2394 
 L 320 1958 
@@ -3911,9 +3927,9 @@ z
      <use xlink:href="#NotoSansCJKkr-Regular-d53b" transform="translate(1189.609375 0)"/>
     </g>
    </g>
-   <g id="text_15">
+   <g id="text_18">
     <!-- 변화를 평소의 흔들림과 구별할 수 -->
-    <g style="fill: #1e1a2b" transform="translate(596.7 240.433) scale(0.136 -0.136)">
+    <g style="fill: #1e1a2b" transform="translate(596.7 259.69) scale(0.16 -0.16)">
      <defs>
       <path id="NotoSansCJKkr-Regular-e1c4" d="M 3174 1600 
 C 1971 1600 1248 1222 1248 557 
@@ -4179,9 +4195,9 @@ z
      <use xlink:href="#NotoSansCJKkr-Regular-d013" transform="translate(1285.625 0)"/>
     </g>
    </g>
-   <g id="text_16">
+   <g id="text_19">
     <!-- 없다. -->
-    <g style="fill: #1e1a2b" transform="translate(596.7 261.513) scale(0.136 -0.136)">
+    <g style="fill: #1e1a2b" transform="translate(596.7 284.49) scale(0.16 -0.16)">
      <use xlink:href="#NotoSansCJKkr-Regular-d3c1"/>
      <use xlink:href="#NotoSansCJKkr-Regular-c0df" transform="translate(92 0)"/>
      <use xlink:href="#NotoSansCJKkr-Regular-f" transform="translate(184 0)"/>
@@ -4190,8 +4206,8 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pe90f8ec16c">
-   <rect x="0" y="0" width="864" height="332.725"/>
+  <clipPath id="pbb948fafc4">
+   <rect x="0" y="0" width="864" height="388.51"/>
   </clipPath>
  </defs>
 </svg>
