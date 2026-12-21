@@ -68,19 +68,20 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 #team iframe{width:100%;height:86vh;border:1px solid var(--g1);border-radius:10px;background:#fff}
 footer{font-size:12.5px;color:var(--g);padding:10px 16px 30px;max-width:1200px;margin:0 auto}
 </style>
+<style id="noguard">html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}img,svg,canvas{-webkit-user-drag:none;user-drag:none}@media print{body{display:none!important}}</style>
+<script>(function(){const stop=e=>{e.preventDefault();return false};["contextmenu","copy","cut","dragstart","selectstart"].forEach(t=>document.addEventListener(t,stop,true));document.addEventListener("keydown",e=>{const k=(e.key||"").toLowerCase();if((e.ctrlKey||e.metaKey)&&["c","x","s","p","u","a"].includes(k))stop(e);if(k==="f12")stop(e)},true)})();</script>
 </head>
 <body>
 <header>
   <div class="org">데이터 인텔리전스 · 작성자 크셰트라(본인)</div>
   <h1>쿠폰 캠페인 효과 분석 프로젝트 대시보드</h1>
-  <div class="meta"><span>만든 때 <b id="stamp"></b></span><span>데이터 기간: 711일(102주) 거래 기록</span><span>식료품 체인 2,500가구 · 쿠폰 캠페인 30개</span><span>분석 대상: 핵심 고객 1,077가구</span><span>숫자: 공식 실행 af763fc</span></div>
+  <div class="meta"><span>데이터 기간: 711일(102주) 거래 기록</span><span>식료품 체인 2,500가구 · 쿠폰 캠페인 30개</span><span>분석 대상: 핵심 고객 1,077가구</span></div>
 </header>
 <nav role="tablist">
   <button role="tab" aria-selected="true" data-tab="sum">요약 · 경영진과 마케팅</button>
   <button role="tab" aria-selected="false" data-tab="det">자세히 · 데이터 분석가</button>
   <button role="tab" aria-selected="false" data-tab="des">설계와 점검</button>
   <button role="tab" aria-selected="false" data-tab="team">팀 대시보드(제출본)</button>
-  <button role="tab" aria-selected="false" data-tab="nv">네이버 블로그용 복사</button>
 </nav>
 <main>
 <section class="tab" id="sum">
@@ -102,7 +103,7 @@ footer{font-size:12.5px;color:var(--g);padding:10px 16px 30px;max-width:1200px;m
     <svg id="forest"></svg>
     <div class="legend"><span><i style="background:var(--v9)"></i>효과 있음</span><span><i style="background:var(--v3)"></i>효과 확인 못 함</span><span><i style="background:var(--g)"></i>음의 효과</span><span><i style="background:#fff;border:2px solid var(--g)"></i>판정 보류(위약 검정 실패)</span><span><i style="background:var(--g1)"></i>감지 한계</span></div>
     <div class="so"><b>시사점</b>이 결과는 쿠폰에 효과가 없다는 뜻이 아니라, 지금 보내는 방식으로는 효과를 측정할 수 없었다는 뜻이다. 그래서 지난 결과만으로 쿠폰 예산을 줄일 근거는 없다.</div>
-    <div class="src">출처: 분석 1~4 결과 파일(af763fc) · 기준 구간 17~32주와 캠페인 유효 주 · 가구 단위 부트스트랩 10,000번</div>
+    <div class="src">출처: 분석 1~4 결과 파일 · 기준 구간 17~32주와 캠페인 유효 주 · 가구 단위 부트스트랩 10,000번</div>
   </div>
 
   <div class="band" id="e2"><b>근거 2</b><span>쿠폰을 받은 가구는 캠페인 전부터 더 사던 가구였고, 빼 둔 가구가 없어 비교할 수 없었다</span></div>
@@ -164,7 +165,7 @@ footer{font-size:12.5px;color:var(--g);padding:10px 16px 30px;max-width:1200px;m
 <div class="ac"><div class="h">판정을 굳히려면</div><div class="b">재표본 수에 강한 판정</div><div class="t">재표본 횟수를 1,000번과 10,000번으로 바꾸면 캠페인 16·20의 매출 판정이 바뀐다.</div></div>
 </div>
     <p style="font-size:13px;margin:0"><b>효과</b> 이중차분: 받은 가구의 (캠페인 중 − 기준 구간) 변화에서 비교 가구의 같은 변화를 뺀 값. <b>판정 보류</b> 캠페인이 없던 기간에 같은 계산을 한 위약 검정(17~24주 → 25~32주)의 구간이 0을 벗어날 때. <b>감지 한계</b> 위약 95% 구간 폭의 절반. <b>최소 검출 효과</b> 무작위로 빼 둔 가구 수로 잡아낼 수 있는 가장 작은 효과.<br>
-    <b>출처</b> dunnhumby The Complete Journey(공개 데이터) · 분석 1~5 결과 파일(공식 실행 af763fc). 새 결과 파일로 숫자 파일을 다시 만들면 이 화면의 숫자와 제목이 함께 바뀐다.</p>
+    <b>출처</b> dunnhumby The Complete Journey(공개 데이터) · 분석 1~5 결과 파일. 새 결과 파일로 숫자 파일을 다시 만들면 이 화면의 숫자와 제목이 함께 바뀐다.</p>
   </div>
 </section>
 
@@ -221,56 +222,14 @@ footer{font-size:12.5px;color:var(--g);padding:10px 16px 30px;max-width:1200px;m
   <div class="card tw"><table id="honest"></table></div>
   <div class="band"><b>숫자 파일 구조</b><span>숫자와 결론 문장은 숫자 파일에서만 나온다</span></div>
   <div class="card"><svg id="flow"></svg>
-  <p style="font-size:13px;margin:6px 0 0">이 화면은 숫자를 새로 계산하지 않는다. 판정 집계, 맞춤 곡선, 최소 검출 효과 곡선, 누적 이득, 결론 문장은 모두 <code>build_dashboard_data.py</code>가 결과 파일에서 계산해 <code>dashboard_data.json</code>과 화면이 읽는 <code>data.js</code>에 담는다. 같은 스크립트가 글의 숫자(1/25, ±8.9%, 25/25, 9.9%, 13.6%, 64%, k 92, R² 0.58)와 맞는지 assert로 대조한다.</p></div>
+  <p style="font-size:13px;margin:6px 0 0">이 화면은 숫자를 새로 계산하지 않는다. 판정 집계, 맞춤 곡선, 최소 검출 효과 곡선, 누적 이득, 결론 문장은 모두 계산 단계가 결과 파일에서 계산해 화면이 읽는 숫자 파일에 담는다. 같은 스크립트가 글의 숫자(1/25, ±8.9%, 25/25, 9.9%, 13.6%, 64%, k 92, R² 0.58)와 맞는지 assert로 대조한다.</p></div>
 </section>
 
 <section class="tab" id="team" hidden>
   <p style="font-size:13px">팀이 제출한 대시보드 원본이다(팀원 이름은 익명 처리). 4명 팀에서 작성자는 팀장(PM)을 맡았다.</p>
   <iframe data-src="team-dashboard.html" title="팀 대시보드 제출본"></iframe>
 </section>
-<section class="tab" id="nv" hidden>
-<div class="card"><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px"><b>네이버 블로그용</b><span style="color:var(--g);font-size:13px">버튼을 누르고 네이버 글쓰기 화면에 붙여 넣으면 제목·설명·화면 이미지가 그대로 들어간다</span>
-<button id="nvcopy" style="border:1px solid var(--v7);background:#fff;color:var(--v7);border-radius:8px;padding:7px 12px;cursor:pointer">본문 전체 복사</button></div>
-<div id="nvbody" style="line-height:1.85;font-size:16px"><h2 class="nvh">쿠폰 캠페인 효과 분석 프로젝트 대시보드</h2>
-<p>쿠폰 캠페인 효과 분석 프로젝트에서 만든 대시보드의 화면을 탭별로 옮겼다. 실제 대시보드에서는 지표와 정렬을 바꾸고, 그래프에 마우스를 올려 숫자를 확인할 수 있다.</p>
-<p>&nbsp;</p><h3 class="nvh">요약 · 경영진과 마케팅</h3><p>결정하는 사람이 5분 안에 보는 화면이다. 결론, 이유 세 가지, 처방과 핵심 숫자, 근거 그래프를 한 화면에 모았다.</p>
-<p><img src="naver/dash-sum-1.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-sum-1.png" alt="요약 · 경영진과 마케팅"></p>
-<p><img src="naver/dash-sum-2.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-sum-2.png" alt="요약 · 경영진과 마케팅"></p>
-<p><img src="naver/dash-sum-3.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-sum-3.png" alt="요약 · 경영진과 마케팅"></p>
-<p><img src="naver/dash-sum-4.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-sum-4.png" alt="요약 · 경영진과 마케팅"></p>
-<p>&nbsp;</p><h3 class="nvh">자세히 · 데이터 분석가</h3><p>데이터 분석가가 판정을 다시 따라가는 화면이다. 캠페인별 효과와 구간, 감지 한계, 견고성 확인을 지표마다 펼쳐 볼 수 있다.</p>
-<p><img src="naver/dash-det-1.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-det-1.png" alt="자세히 · 데이터 분석가"></p>
-<p><img src="naver/dash-det-2.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-det-2.png" alt="자세히 · 데이터 분석가"></p>
-<p><img src="naver/dash-det-3.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-det-3.png" alt="자세히 · 데이터 분석가"></p>
-<p>&nbsp;</p><h3 class="nvh">설계와 점검</h3><p>결과를 보기 전에 정한 판정 기준과 점검 항목, 숫자의 출처를 모았다.</p>
-<p><img src="naver/dash-des-1.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-des-1.png" alt="설계와 점검"></p>
-<p><img src="naver/dash-des-2.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-des-2.png" alt="설계와 점검"></p>
-<p>&nbsp;</p><h3 class="nvh">팀 대시보드(제출본) · 개요, 누구에게 보낼까, 홀드아웃 계산기</h3><p>팀이 제출한 대시보드의 첫 화면이다. 네 분야의 판정, 다음 캠페인에 보낼 가구 우선순위, 홀드아웃 계산기를 담았다.</p>
-<p><img src="naver/dash-team-overview-1.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-overview-1.png" alt="팀 대시보드(제출본) · 개요, 누구에게 보낼까, 홀드아웃 계산기"></p>
-<p><img src="naver/dash-team-overview-2.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-overview-2.png" alt="팀 대시보드(제출본) · 개요, 누구에게 보낼까, 홀드아웃 계산기"></p>
-<p><img src="naver/dash-team-overview-3.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-overview-3.png" alt="팀 대시보드(제출본) · 개요, 누구에게 보낼까, 홀드아웃 계산기"></p>
-<p>&nbsp;</p><h3 class="nvh">팀 대시보드(제출본) · 쿠폰 효과 분석</h3><p>캠페인 25개의 판정 표와 검증 결과를 분야별로 볼 수 있다.</p>
-<p><img src="naver/dash-team-detail-1.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-detail-1.png" alt="팀 대시보드(제출본) · 쿠폰 효과 분석"></p>
-<p><img src="naver/dash-team-detail-2.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-detail-2.png" alt="팀 대시보드(제출본) · 쿠폰 효과 분석"></p>
-<p><img src="naver/dash-team-detail-3.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-detail-3.png" alt="팀 대시보드(제출본) · 쿠폰 효과 분석"></p>
-<p><img src="naver/dash-team-detail-4.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-detail-4.png" alt="팀 대시보드(제출본) · 쿠폰 효과 분석"></p>
-<p><img src="naver/dash-team-detail-5.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-detail-5.png" alt="팀 대시보드(제출본) · 쿠폰 효과 분석"></p>
-<p>&nbsp;</p><h3 class="nvh">팀 대시보드(제출본) · 제언</h3><p>다음 캠페인 설계 제언과 받는 사람별 할 일이다.</p>
-<p><img src="naver/dash-team-rec-1.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-rec-1.png" alt="팀 대시보드(제출본) · 제언"></p>
-<p><img src="naver/dash-team-rec-2.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-rec-2.png" alt="팀 대시보드(제출본) · 제언"></p></div></div>
-<style>#nvbody img{max-width:100%;border:1px solid var(--g1);border-radius:8px}#nvbody h2{color:var(--v9)}#nvbody h3{color:var(--v7);margin-top:1.4em}</style>
-<script>
-document.getElementById("nvcopy").addEventListener("click",async e=>{
- const c=document.getElementById("nvbody").cloneNode(true);
- c.querySelectorAll("img").forEach(i=>{i.src=i.dataset.blog;i.removeAttribute("data-blog");i.style.maxWidth="100%"});
- const F="'Noto Sans KR','Noto Sans CJK KR','Pretendard',sans-serif";
- c.querySelectorAll("p,h2,h3").forEach(x=>x.style.fontFamily=F);
- const h=c.innerHTML, t=c.innerText;
- try{await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([h],{type:"text/html"}),"text/plain":new Blob([t],{type:"text/plain"})})]);e.target.textContent="복사됨 · 네이버에 붙여 넣기"}
- catch(err){const d=document.createElement("div");d.contentEditable=true;d.innerHTML=h;document.body.appendChild(d);const r=document.createRange();r.selectNodeContents(d);const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand("copy");d.remove();e.target.textContent="복사됨 · 네이버에 붙여 넣기"}
-});
-</script>
-</section>
+
 </main>
 <footer>이 화면은 더블클릭으로 열리고 인터넷 연결 없이 그려진다. 그림의 숫자는 모두 data.js에서 읽는다.</footer>
 <div id="tip" role="tooltip"></div>
@@ -312,7 +271,7 @@ const VCOL = {"효과 있음":C.v9, "음의 효과":C.g, "효과 확인 못 함"
 function select(c){ S.sel = c; drawForest(); drawHeat(); drawDumb(); drawScatter(); drawTable(); }
 
 // ───────────── 결론과 핵심 숫자 (모두 숫자 파일에서) ─────────────
-$("stamp").textContent = D.stamp;
+
 const H = D.headline, cs = D.counts.sales, nS = judged("sales").length;
 $("answer").innerHTML = `<div class="acards">
 <div class="ac dk"><div class="h">결론</div><div class="b">확인된 캠페인<br>25개 중 ${cs["효과 있음"]}개</div><div class="t">지금 보내는 방식으로는 ±${D.dl_median.sales.toFixed(2)}%보다 작은 쿠폰 캠페인 효과를 0과 구분할 수 없다. 효과가 없다는 뜻이 아니라 측정할 수 없게 보냈다는 뜻이다.</div></div>
@@ -571,7 +530,7 @@ T("honest", ["그림", "축 기준", "차트 종류와 질문", "표본", "색",
 function drawFlow(){
   // 12-20 22시: 좁은 화면(휴대폰)에서는 상자를 세로로 쌓아 글자가 상자 밖으로 나가거나 겹치지 않게 한다
   const W = wid("flow", 900), narrow = W < 640;
-  const box = [["결과 파일","analysis1~5.json"], ["build_dashboard_data.py","계산과 대조"], ["dashboard_data.json","+ data.js"], ["index.html","그리기만"]];
+  const box = [["결과 파일","분석 1~5"], ["계산 단계","계산과 대조"], ["숫자 파일","화면용 숫자"], ["화면","그리기만"]];
   const bw = narrow ? W : (W-3*28)/4, bh = 56, gap = narrow ? 26 : 28;
   const H = narrow ? 4*bh + 3*gap + 52 : 120, svg = clear($("flow"), W, H);
   box.forEach(([a,b],i) => { const x = narrow ? 0 : i*(bw+gap), y = narrow ? i*(bh+gap) : 12;
