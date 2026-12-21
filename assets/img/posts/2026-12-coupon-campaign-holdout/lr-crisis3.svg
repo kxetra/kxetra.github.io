@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T08:43:08.912558</dc:date>
+    <dc:date>2026-12-21T08:44:06.194636</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 32.4 59.9 32.4 72.86
 L 32.4 333.55 
 Q 32.4 346.51 45.36 346.51 
 z
-" clip-path="url(#p50896d829a)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p12ba21ab22)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 318.06 346.51 
@@ -53,7 +53,7 @@ Q 305.1 59.9 305.1 72.86
 L 305.1 333.55 
 Q 305.1 346.51 318.06 346.51 
 z
-" clip-path="url(#p50896d829a)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p12ba21ab22)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 590.76 346.51 
@@ -66,7 +66,7 @@ Q 577.8 59.9 577.8 72.86
 L 577.8 333.55 
 Q 577.8 346.51 590.76 346.51 
 z
-" clip-path="url(#p50896d829a)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p12ba21ab22)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 위기 3. 처방이 원칙에 그칠 위험 -->
@@ -4345,7 +4345,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p50896d829a">
+  <clipPath id="p12ba21ab22">
    <rect x="0" y="0" width="864" height="400.51"/>
   </clipPath>
  </defs>

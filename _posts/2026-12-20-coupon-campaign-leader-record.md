@@ -3,7 +3,7 @@ title: "[아이펠 데이터 인텔리전스 부트캠프] 쿠폰 캠페인 효�
 date: 2026-12-20 00:00:00 +0900
 categories: [프로젝트 팀장 기록, 캠페인 분석]
 tags: [프로젝트팀장, 프로젝트관리, PM, 분석설계, 품질관리, 팀운영, 쿠폰캠페인, 홀드아웃, 의사결정지원, 아이펠, 데이터인텔리전스부트캠프]
-description: 쿠폰 캠페인 효과를 확정할 수 없다는 결과를 다음 캠페인의 발송 설계로 바꾼 프로젝트 팀장의 기록. 운영 기준, 단계별로 한 일, 위기 세 번의 결정, 직접 분석과 검증, 다른 팀장을 위한 점검표.
+description: 쿠폰 캠페인 효과를 확정할 수 없다는 결과를 다음 캠페인의 발송 설계로 바꾼 프로젝트 팀장의 기록. 운영 기준, 단계별로 한 일, 위기 세 번의 결정, 직접 분석과 검증, 팀장 점검표.
 ---
 
 <style>article .kw{color:#5B21B6;font-weight:500}[data-mode=dark] article .kw{color:#C4B5FD}</style>
@@ -50,7 +50,7 @@ description: 쿠폰 캠페인 효과를 확정할 수 없다는 결과를 다음
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/lr-next.svg)
 
-비슷한 분석 프로젝트를 이끄는 팀장이 그대로 가져다 쓸 수 있도록, 이번에 효과가 있었던 점검 항목을 <span class="kw">단계별 점검표</span>로 모았다.
+이번 프로젝트에서 효과가 있었던 점검 항목은 <span class="kw">팀장 점검표</span>로 모았다.
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/lr-checklist.svg)
 

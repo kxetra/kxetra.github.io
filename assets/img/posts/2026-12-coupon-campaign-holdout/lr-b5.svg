@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T08:43:10.277814</dc:date>
+    <dc:date>2026-12-21T08:44:07.395902</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 5.4 5.4 5.4 21.6
 L 5.4 180.75 
 Q 5.4 196.95 21.6 196.95 
 z
-" clip-path="url(#p2d3797a0ee)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-linejoin: miter"/>
+" clip-path="url(#p050977e238)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 5 -->
@@ -1453,7 +1453,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p2d3797a0ee">
+  <clipPath id="p050977e238">
    <rect x="0" y="0" width="864" height="202.35"/>
   </clipPath>
  </defs>
