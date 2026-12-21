@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T07:12:21.166837</dc:date>
+    <dc:date>2026-12-21T07:20:39.209953</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 32.4 185.1 32.4 198.06
 L 32.4 365.95 
 Q 32.4 378.91 45.36 378.91 
 z
-" clip-path="url(#p4d3e58f904)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pc358a79df9)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 318.06 378.91 
@@ -53,7 +53,7 @@ Q 305.1 185.1 305.1 198.06
 L 305.1 365.95 
 Q 305.1 378.91 318.06 378.91 
 z
-" clip-path="url(#p4d3e58f904)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pc358a79df9)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 590.76 378.91 
@@ -66,7 +66,7 @@ Q 577.8 185.1 577.8 198.06
 L 577.8 365.95 
 Q 577.8 378.91 590.76 378.91 
 z
-" clip-path="url(#p4d3e58f904)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pc358a79df9)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 결과를 보기 전에 먼저 적은 것 -->
@@ -3966,7 +3966,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p4d3e58f904">
+  <clipPath id="pc358a79df9">
    <rect x="0" y="0" width="864" height="422.11"/>
   </clipPath>
  </defs>

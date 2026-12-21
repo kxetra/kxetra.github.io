@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>쿠폰 캠페인 효과 분석 프로젝트 대시보드</title>
+<style>
+/* 색: 딥 바이올렛 단계 + 진한 회색 + 작은 강조(일렉트릭 바이올렛, 그림에는 쓰지 않음) */
+:root{--v9:#2E1A5C;--v7:#4B2C8A;--v5:#6E4FB3;--v3:#A391D4;--v1:#E3DCF3;--ev:#7C3AED;--g:#6E6E7C;--g2:#B9B9C4;--g1:#ECECF1;--ink:#1E1A2B;--bg:#F7F6FA}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.7 "Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",-apple-system,sans-serif}
+header{background:linear-gradient(100deg,var(--v9),var(--v7));color:#fff;padding:16px 20px 12px}
+header .org{font-size:13px;opacity:.9}
+header h1{margin:2px 0 6px;font-size:22px;line-height:1.35}
+header .meta{font-size:13px;display:flex;flex-wrap:wrap;gap:2px 16px;opacity:.95}
+nav{display:flex;flex-wrap:wrap;gap:4px;padding:8px 12px 0;background:var(--v7)}
+nav button{border:0;background:transparent;color:#fff;padding:9px 13px;font:inherit;font-size:14px;font-weight:700;border-radius:8px 8px 0 0;cursor:pointer}
+nav button[aria-selected=true]{background:var(--bg);color:var(--v9);box-shadow:inset 0 3px 0 var(--ev)}
+main section.tab{max-width:1200px;margin:0 auto;padding:16px 14px 8px}
+.ask{background:var(--v7);color:#fff;font-weight:700;border-radius:10px;padding:12px 16px;font-size:16px}
+.acards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.ac{background:#E3DCF3;border-radius:12px;padding:14px 16px}.ac.dk{background:#2E1A5C;color:#fff}.ac .h{font-size:13px;font-weight:700;opacity:.85}.ac .b{font-size:22px;font-weight:800;color:#4B2C8A;margin:4px 0 6px;line-height:1.3}.ac.dk .b{color:#fff}.ac .t{font-size:14px;line-height:1.6}@media(max-width:800px){.acards{grid-template-columns:1fr}}
+.ask small{display:block;font-weight:400;font-size:13px;opacity:.9}
+.ans{margin-top:10px}
+.ans p{margin:2px 0}.ans p:first-child{font-weight:800;font-size:17px;color:var(--v9)}
+.ans .who{font-size:13px;color:var(--g)}
+.map{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.map a{flex:1 1 140px;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--v1);border-radius:8px;padding:6px 10px;font-size:13px}
+.map a b{display:inline-block;background:var(--v7);color:#fff;border-radius:5px;padding:0 6px;margin-right:6px}
+.band{background:linear-gradient(100deg,var(--v9),var(--v7) 70%,var(--v5));color:#fff;border-radius:10px;padding:9px 16px;margin:22px 0 10px}
+.band b{font-size:17px;margin-right:10px}.band span{font-size:14.5px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:10px}
+.kpi{background:#fff;border:1px solid var(--g1);border-top:3px solid var(--ev);border-radius:10px;padding:10px 13px}
+.kpi .l{font-size:13px;font-weight:700;color:var(--ink)}
+.kpi .v{font-size:30px;font-weight:800;color:var(--v9);line-height:1.15;font-variant-numeric:tabular-nums;margin:4px 0}
+.kpi .v small{font-size:15px;color:var(--g);font-weight:700}
+.kpi .c{font-size:13px;color:var(--ink)}.kpi .c b{color:var(--v7)}
+.kpi .d{display:inline-block;font-size:12px;font-weight:700;color:var(--v9);background:var(--v1);border-radius:6px;padding:0 6px;margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
+.card{background:#fff;border:1px solid var(--g1);border-radius:12px;padding:14px;grid-column:span 12;min-width:0}
+@media(min-width:960px){.s6{grid-column:span 6}}
+.fig{font-size:13px;font-weight:800;color:var(--v7);letter-spacing:.01em}
+.card h3{margin:2px 0 2px;font-size:17px;line-height:1.45;color:var(--ink)}
+.card .sub{margin:0 0 8px;font-size:13px;color:var(--g)}
+.ctl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px;font-size:13px}
+.seg{display:inline-flex;border:1px solid var(--v5);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:#fff;color:var(--v7);padding:5px 10px;font:inherit;font-size:13px;cursor:pointer;min-height:32px}
+.seg button[aria-pressed=true]{background:var(--v7);color:#fff;font-weight:700}
+input[type=range]{accent-color:var(--v7)}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:inherit;fill:var(--ink)}
+.ax text{fill:var(--g);font-size:12px}.ax line{stroke:var(--g2)}
+.grd{stroke:var(--g1)}.hit{fill:transparent;cursor:pointer}.sel-row{fill:var(--v1)}
+.so{margin-top:10px;background:var(--v1);border-radius:8px;padding:8px 12px;font-size:14px}
+.so b:first-child{color:var(--v9);margin-right:6px}
+.readout{font-size:14px;margin:6px 0 0}.readout b{color:var(--v9);font-size:18px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--ink);margin-top:6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:4px}
+.src{font-size:12px;color:var(--g);margin-top:6px}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-size:13px;padding:8px 10px;border-radius:8px;max-width:270px;opacity:0;transition:opacity .08s;z-index:9;line-height:1.5}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--g1);text-align:left;vertical-align:top}
+th{background:var(--v1);color:var(--v9);font-weight:700}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto}
+.tag{display:inline-block;border-radius:6px;padding:0 7px;font-size:12px;font-weight:700;background:var(--v7);color:#fff}
+.tag.g{background:var(--g)}.tag.l{background:var(--v1);color:var(--v9)}
+.ok{color:var(--v7);font-weight:800}
+#team iframe{width:100%;height:86vh;border:1px solid var(--g1);border-radius:10px;background:#fff}
+footer{font-size:12.5px;color:var(--g);padding:10px 16px 30px;max-width:1200px;margin:0 auto}
+</style>
+</head>
+<body>
+<header>
+  <div class="org">데이터 인텔리전스 · 작성자 크셰트라(본인)</div>
+  <h1>쿠폰 캠페인 효과 분석 프로젝트 대시보드</h1>
+  <div class="meta"><span>만든 때 <b id="stamp"></b></span><span>데이터 기간: 711일(102주) 거래 기록</span><span>식료품 체인 2,500가구 · 쿠폰 캠페인 30개</span><span>분석 대상: 핵심 고객 1,077가구</span><span>숫자: 공식 실행 af763fc</span></div>
+</header>
+<nav role="tablist">
+  <button role="tab" aria-selected="true" data-tab="sum">요약 · 경영진과 마케팅</button>
+  <button role="tab" aria-selected="false" data-tab="det">자세히 · 데이터 분석가</button>
+  <button role="tab" aria-selected="false" data-tab="des">설계와 점검</button>
+  <button role="tab" aria-selected="false" data-tab="team">팀 대시보드(제출본)</button>
+  <button role="tab" aria-selected="false" data-tab="nv">네이버 블로그용 복사</button>
+</nav>
+<main>
+<section class="tab" id="sum">
+  <div class="ask">받은 질문 · 지난 쿠폰 캠페인은 매출을 올렸나? 다음 분기 쿠폰은 어떻게 보내야 하나?<small>결정하는 사람: 유통사의 마케팅·CRM 책임자 · 분기 계획 회의 전에 5분 안에 본다</small></div>
+  <div class="ans" id="answer"></div>
+  <div class="map">
+    <a href="#k"><b>1</b>핵심 숫자</a><a href="#e1"><b>2</b>근거 1~3</a><a href="#dec"><b>3</b>결정 제안</a><a href="#watch"><b>4</b>지켜볼 지표</a><a href="#lim"><b>5</b>한계·정의·출처</a>
+  </div>
+
+  <div class="band" id="k"><b>핵심 숫자</b><span>숫자마다 비교 기준과 차이를 함께 둔다</span></div>
+  <div class="kpis" id="kpis"></div>
+
+  <div class="band" id="e1"><b>근거 1</b><span>쿠폰 캠페인 25개 가운데 매출을 늘렸다고 확인된 캠페인은 1개다</span></div>
+  <div class="card">
+    <div class="fig">그림 1. 포레스트 플롯(Forest Plot)</div>
+    <h3 id="t1"></h3>
+    <p class="sub">점 = 캠페인별 효과(쿠폰을 받은 가구의 변화 − 비교 가구의 변화), 가로선 = 95% 구간, 회색 띠 = 감지 한계(이 폭 안의 효과는 0과 구분되지 않음). 받은 가구가 30가구 미만인 캠페인 5개는 판정하지 않아 뺐다. 줄을 누르면 다른 그림도 같은 캠페인을 표시한다.</p>
+    <div class="ctl"><span>지표</span><span class="seg" id="metricSeg"></span><span>정렬</span><span class="seg" id="sortSeg"></span></div>
+    <svg id="forest"></svg>
+    <div class="legend"><span><i style="background:var(--v9)"></i>효과 있음</span><span><i style="background:var(--v3)"></i>효과 확인 못 함</span><span><i style="background:var(--g)"></i>음의 효과</span><span><i style="background:#fff;border:2px solid var(--g)"></i>판정 보류(위약 검정 실패)</span><span><i style="background:var(--g1)"></i>감지 한계</span></div>
+    <div class="so"><b>시사점</b>이 결과는 쿠폰에 효과가 없다는 뜻이 아니라, 지금 보내는 방식으로는 효과를 측정할 수 없었다는 뜻이다. 그래서 지난 결과만으로 쿠폰 예산을 줄일 근거는 없다.</div>
+    <div class="src">출처: 분석 1~4 결과 파일(af763fc) · 기준 구간 17~32주와 캠페인 유효 주 · 가구 단위 부트스트랩 10,000번</div>
+  </div>
+
+  <div class="band" id="e2"><b>근거 2</b><span>쿠폰을 받은 가구는 캠페인 전부터 더 사던 가구였고, 빼 둔 가구가 없어 비교할 수 없었다</span></div>
+  <div class="grid">
+    <div class="card s6">
+      <div class="fig">그림 2. 덤벨 차트(Dumbbell Chart)</div>
+      <h3 id="t2"></h3>
+      <p class="sub">캠페인 전 기준 구간(17~32주)의 가구당 주간 매출(달러). 진한 점 = 쿠폰을 받은 가구, 연한 점 = 비교 가구, 오른쪽 숫자 = 받은 가구 ÷ 비교 가구.</p>
+      <svg id="dumb"></svg>
+      <div class="so"><b>시사점</b>두 집단의 출발선이 달라 비교가 기울었다. 캠페인 전 지출이 비슷한 가구끼리 견주자 매출의 음의 효과 4개가 사라졌다.</div>
+    </div>
+    <div class="card s6">
+      <div class="fig">그림 3. 홀드아웃 계산기(What-if Calculator)</div>
+      <h3 id="t3"></h3>
+      <p class="sub">핵심 고객 1,077가구에 쿠폰을 보내면서 일부를 무작위로 빼 둘 때, 잡아낼 수 있는 가장 작은 매출 효과(최소 검출 효과). 슬라이더나 곡선을 눌러 빼 둘 가구 수를 바꾼다.</p>
+      <div class="ctl"><label for="hold">빼 둘 가구</label><input type="range" id="hold" min="30" max="538" step="1" value="200" style="flex:1;min-width:140px"><b id="holdV"></b></div>
+      <svg id="mde"></svg>
+      <p class="readout" id="mdeOut"></p>
+      <div class="so"><b>시사점</b>마케팅팀이 발송 명단에서 200가구만 무작위로 빼 두면, 추가 집행비 없이 다음 캠페인부터 쿠폰 효과를 측정할 수 있다.</div>
+    </div>
+  </div>
+
+  <div class="band" id="e4"><b>근거 3</b><span>쿠폰을 쓸 가구는 예측 점수의 순위로 미리 고를 수 있다</span></div>
+  <div class="card">
+    <div class="fig">그림 4. 누적 이득 곡선(Cumulative Gains Chart)</div>
+    <h3 id="t4"></h3>
+    <p class="sub">시험 캠페인 18~25의 2,298쌍(가구×캠페인)을 예측 점수가 높은 순으로 줄 세웠을 때, 실제 쿠폰 사용이 앞쪽에 얼마나 모이는지 보여 준다. 점선은 가구를 무작위로 고를 때다. 슬라이더로 고를 비율을 바꾼다.</p>
+    <div class="ctl"><label for="topk">상위</label><input type="range" id="topk" min="10" max="100" step="10" value="20" style="flex:1;min-width:140px"><b id="topkV"></b></div>
+    <svg id="gains"></svg>
+    <p class="readout" id="gainOut"></p>
+    <div class="so"><b>시사점</b>데이터팀은 쿠폰을 보낼 대상을 예측 순위로 고르고, 예측 확률값 자체는 예산 계산에 쓰지 않는다. 모델이 중간 구간에서 반응률을 높게 예측하기 때문이다(자세히 화면 그림 7).</div>
+  </div>
+
+  <div class="band" id="dec"><b>결정 제안</b><span>무엇을, 왜, 누가, 언제 하고, 어떤 조건에서 멈추나</span></div>
+  <div class="card tw"><table>
+    <tr><th>무엇을</th><th>왜</th><th>누가</th><th>언제</th><th>멈춤 기준</th></tr>
+    <tr><td><b>발송 명단에서 핵심 고객 200가구를 무작위로 빼 둔다</b></td><td id="why1"></td><td>CRM 담당(명단), 데이터 담당(무작위 배정)</td><td>다음 분기 첫 캠페인부터</td><td>빼 둔 가구의 이탈일 비율이 받은 가구보다 감지 한계(4.1%p) 이상 나빠지면 규모를 다시 정한다</td></tr>
+    <tr><td><b>같은 기간에 한 가구에는 캠페인 하나만 보낸다</b></td><td id="why2"></td><td>캠페인 기획 담당</td><td>다음 분기 일정표부터</td><td>겹침이 불가피하면 겹친 가구를 판정에서 빼고 그 수를 보고한다</td></tr>
+    <tr><td><b>쿠폰을 보낼 대상은 예측 순위로 고른다</b></td><td id="why3"></td><td>데이터 담당</td><td>무작위 제외와 함께 시험</td><td>새 캠페인에서 상위 20%의 포착률이 무작위(20%)에 가까워지면 순위 사용을 멈춘다</td></tr>
+  </table>
+  <p style="margin:10px 0 0"><span class="tag g">권하지 않는 안</span> ① 지난 결과만으로 쿠폰 예산을 줄이는 안: 이 결과는 효과가 없다는 근거가 아니라 효과를 측정할 수 없었다는 결과다. ② 효과가 나온 캠페인 23을 그대로 반복하는 안: 비교 방법을 바꾸면 캠페인 23의 효과가 흔들린다(자세히 화면 그림 8).</p></div>
+
+  <div class="band" id="watch"><b>지켜볼 지표</b><span>선행 지표, 핵심 지표, 가드레일 지표</span></div>
+  <div class="card tw"><table>
+    <tr><th>구분</th><th>지표</th><th class="n">지금 값</th><th class="n">기준선</th><th>신호</th><th>이유</th></tr>
+    <tr><td><span class="tag l">선행</span></td><td>캠페인당 무작위로 빼 둔 가구 수</td><td class="n">0</td><td class="n">200</td><td>200 미만이면 그 캠페인은 "판정 불가"로 표시</td><td>빼 둔 가구 수가 측정할 수 있는 효과의 크기를 정한다</td></tr>
+    <tr><td><span class="tag l">선행</span></td><td>같은 기간에 겹쳐 받은 가구 비율</td><td class="n" id="ovl"></td><td class="n">0%</td><td>0%보다 크면 겹친 가구 수를 보고</td><td>겹치면 캠페인별 몫을 나눌 수 없다</td></tr>
+    <tr><td><span class="tag">핵심</span></td><td>빼 둔 가구 대비 가구당 주간 매출 차이</td><td class="n">측정 전</td><td class="n">0</td><td>95% 구간이 0보다 위면 "효과 있음"</td><td>쿠폰 예산 결정의 근거</td></tr>
+    <tr><td><span class="tag g">가드레일</span></td><td>이탈일 비율 차이(빼 둔 가구 − 받은 가구)</td><td class="n">측정 전</td><td class="n">0</td><td>+4.1%p 이상이면 재검토</td><td>빼 둔 고객을 잃지 않기 위해</td></tr>
+    <tr><td><span class="tag g">가드레일</span></td><td>예측 상위 20%의 반응 포착률</td><td class="n" id="cap"></td><td class="n">20%(무작위)</td><td>무작위에 가까워지면 순위 사용 중단</td><td>모델이 새 캠페인에서도 통하는지 확인</td></tr>
+  </table></div>
+
+  <div class="band" id="lim"><b>한계 · 정의 · 출처</b><span>이 결론을 쓸 때 함께 알아야 할 것</span></div>
+  <div class="card">
+    <div class="acards" style="grid-template-columns:repeat(4,1fr);margin-bottom:10px">
+<div class="ac"><div class="h">결론을 확정하려면</div><div class="b">무작위 비교군</div><div class="t">지금 결과는 받은 가구와 비교 가구의 출발선 차이(그림 2)를 완전히 지우지 못한다.</div></div>
+<div class="ac"><div class="h">이익을 보려면</div><div class="b">캠페인 비용 자료</div><div class="t">데이터에 원가와 캠페인 비용이 없어 수익성(ROI)은 보지 못했다.</div></div>
+<div class="ac"><div class="h">숫자를 다시 확인하려면</div><div class="b">원천 데이터 재실행</div><div class="t">이 화면의 숫자는 공식 실행 결과 파일에서 뽑아 글의 숫자와 대조했다. 원천 거래 데이터로 처음부터 다시 돌리지는 못했다.</div></div>
+<div class="ac"><div class="h">판정을 굳히려면</div><div class="b">재표본 수에 강한 판정</div><div class="t">재표본 횟수를 1,000번과 10,000번으로 바꾸면 캠페인 16·20의 매출 판정이 바뀐다.</div></div>
+</div>
+    <p style="font-size:13px;margin:0"><b>효과</b> 이중차분: 받은 가구의 (캠페인 중 − 기준 구간) 변화에서 비교 가구의 같은 변화를 뺀 값. <b>판정 보류</b> 캠페인이 없던 기간에 같은 계산을 한 위약 검정(17~24주 → 25~32주)의 구간이 0을 벗어날 때. <b>감지 한계</b> 위약 95% 구간 폭의 절반. <b>최소 검출 효과</b> 무작위로 빼 둔 가구 수로 잡아낼 수 있는 가장 작은 효과.<br>
+    <b>출처</b> dunnhumby The Complete Journey(공개 데이터) · 분석 1~5 결과 파일(공식 실행 af763fc). 새 결과 파일로 숫자 파일을 다시 만들면 이 화면의 숫자와 제목이 함께 바뀐다.</p>
+  </div>
+</section>
+
+<section class="tab" id="det" hidden>
+  <div class="ask">분석가를 위한 화면 · 판정을 지표별로 나눠 보고, 규모·모델·강건성을 확인한다<small>요약 화면의 결론이 어디서 나왔는지, 어디까지 믿을 수 있는지</small></div>
+  <div class="band"><b>자세히 1</b><span>다섯 지표의 판정을 한 표로 본다</span></div>
+  <div class="card">
+    <div class="fig">그림 5. 하이라이트 표(Highlight Table)</div>
+    <h3 id="t5"></h3>
+    <p class="sub">캠페인 25개 × 지표 5개의 판정. 칸을 누르면 요약 화면 그림 1이 그 지표와 캠페인으로 바뀐다.</p>
+    <svg id="heat"></svg>
+    <div class="legend" id="heatLegend"></div>
+    <div class="so"><b>시사점</b>효과가 특정 지표가 아니라 특정 캠페인에 몰렸다. 분석가는 그 캠페인의 조건(시기·대상·겹침)부터 의심해야 한다.</div>
+  </div>
+  <div class="grid" style="margin-top:12px">
+    <div class="card s6">
+      <div class="fig">그림 6. 산점도(Scatter Plot)</div>
+      <h3 id="t6"></h3>
+      <p class="sub">가로 = 받은 가구 수(로그 눈금), 세로 = 매출 감지 한계. 점선 = k·√(1/받은 + 1/비교) 맞춤(비교 가구는 중앙값). 점 크기 = 비교 가구 수.</p>
+      <svg id="scatter"></svg>
+      <p class="readout" id="scFit" style="font-size:13px"></p>
+      <div class="so"><b>시사점</b>캠페인이 받는 가구 수를 늘리거나 비교 가구를 무작위로 두면 감지 한계가 좁아진다.</div>
+    </div>
+    <div class="card s6">
+      <div class="fig">그림 7. 보정 곡선(Calibration Plot)</div>
+      <h3 id="t7"></h3>
+      <p class="sub">예측 점수 10분위마다 예측한 반응률(가로)과 실제 반응률(세로). 점이 대각선보다 아래면 모델이 반응률을 높게 예측한 것이다.</p>
+      <svg id="calib"></svg>
+      <div class="so"><b>시사점</b>"쿠폰을 쓸 확률 23%" 같은 모델의 확률값을 예산 계산에 쓰지 않고, 순위만 쓴다.</div>
+    </div>
+  </div>
+  <div class="band"><b>자세히 2</b><span>유일하게 효과가 나온 캠페인 23은 비교 방법을 바꾸면 흔들린다</span></div>
+  <div class="card">
+    <div class="fig">그림 8. 강건성 비교(Robustness Check)</div>
+    <h3 id="t8"></h3>
+    <p class="sub">위: 캠페인 23의 매출 효과를 세 방법으로 측정한 값과 95% 구간. 아래: 매출 판정 분포를 핵심 고객 기준과 2,500가구 전체 기준으로 비교(막대는 0부터, 합 25개).</p>
+    <svg id="robust"></svg>
+    <svg id="robust2" style="margin-top:8px"></svg>
+    <div class="so"><b>시사점</b>캠페인 23의 결과만으로 그 캠페인을 반복하지 않는다. 다음 캠페인의 무작위 비교로 다시 확인한다.</div>
+  </div>
+  <div class="band"><b>원본</b><span>필요할 때 펼쳐 보는 판정 표</span></div>
+  <div class="card"><div class="ctl">지표는 요약 화면 그림 1에서 고른 지표를 따른다</div><div class="tw" id="fullTable"></div></div>
+</section>
+
+<section class="tab" id="des" hidden>
+  <div class="ask">이 화면을 어떻게 설계하고 무엇으로 점검했나<small>대시보드 설계 문서의 결정, 흔한 실수 점검표, 정직성 점검, 숫자 파일 구조</small></div>
+  <div class="band"><b>세 줄</b><span>목표와의 연결 · 독자 · 주장</span></div>
+  <div class="card"><p style="margin:0"><b>목표와의 연결</b> 조직이 자기 문제를 정확히 인식하도록 돕는 일이다. "효과 없음"으로 읽힌 결과를 "측정할 수 없게 보냈다"로 바로잡고, 마케팅팀이 다음에 할 일을 정한다.<br><b>독자</b> 마케팅·CRM 책임자와 경영진(요약 화면), 데이터 분석가(자세히 화면), 채용 담당자와 협업자(설계와 점검).<br><b>주장</b> 쿠폰 캠페인 효과를 재려면 보내는 방식부터 바꿔야 한다.</p></div>
+  <div class="band"><b>설계 문서의 결정</b><span>누가 보고 무엇을 결정하나에서 출발했다</span></div>
+  <div class="card tw"><table id="design"></table></div>
+  <div class="band"><b>흔한 실수 점검표</b><span>다 만든 뒤 한 줄씩 확인했다</span></div>
+  <div class="card tw"><table id="few"></table></div>
+  <div class="band"><b>정직성 점검</b><span>그림마다 축, 차트 종류, 표본, 색, 출처를 확인했다</span></div>
+  <div class="card tw"><table id="honest"></table></div>
+  <div class="band"><b>숫자 파일 구조</b><span>숫자와 결론 문장은 숫자 파일에서만 나온다</span></div>
+  <div class="card"><svg id="flow"></svg>
+  <p style="font-size:13px;margin:6px 0 0">이 화면은 숫자를 새로 계산하지 않는다. 판정 집계, 맞춤 곡선, 최소 검출 효과 곡선, 누적 이득, 결론 문장은 모두 <code>build_dashboard_data.py</code>가 결과 파일에서 계산해 <code>dashboard_data.json</code>과 화면이 읽는 <code>data.js</code>에 담는다. 같은 스크립트가 글의 숫자(1/25, ±8.9%, 25/25, 9.9%, 13.6%, 64%, k 92, R² 0.58)와 맞는지 assert로 대조한다.</p></div>
+</section>
+
+<section class="tab" id="team" hidden>
+  <p style="font-size:13px">팀이 제출한 대시보드 원본이다(팀원 이름은 익명 처리). 4명 팀에서 작성자는 팀장(PM)을 맡았다.</p>
+  <iframe data-src="team-dashboard.html" title="팀 대시보드 제출본"></iframe>
+</section>
+<section class="tab" id="nv" hidden>
+<div class="card"><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px"><b>네이버 블로그용</b><span style="color:var(--g);font-size:13px">버튼을 누르고 네이버 글쓰기 화면에 붙여 넣으면 제목·설명·화면 이미지가 그대로 들어간다</span>
+<button id="nvcopy" style="border:1px solid var(--v7);background:#fff;color:var(--v7);border-radius:8px;padding:7px 12px;cursor:pointer">본문 전체 복사</button></div>
+<div id="nvbody" style="line-height:1.85;font-size:16px"><h2 class="nvh">쿠폰 캠페인 효과 분석 프로젝트 대시보드</h2>
+<p>쿠폰 캠페인 효과 분석 프로젝트에서 만든 대시보드의 화면을 탭별로 옮겼다. 실제 대시보드에서는 지표와 정렬을 바꾸고, 그래프에 마우스를 올려 숫자를 확인할 수 있다.</p>
+<p>&nbsp;</p><h3 class="nvh">요약 · 경영진과 마케팅</h3><p>결정하는 사람이 5분 안에 보는 화면이다. 결론, 이유 세 가지, 처방과 핵심 숫자, 근거 그래프를 한 화면에 모았다.</p>
+<p><img src="naver/dash-sum-1.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-sum-1.png" alt="요약 · 경영진과 마케팅"></p>
+<p><img src="naver/dash-sum-2.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-sum-2.png" alt="요약 · 경영진과 마케팅"></p>
+<p><img src="naver/dash-sum-3.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-sum-3.png" alt="요약 · 경영진과 마케팅"></p>
+<p><img src="naver/dash-sum-4.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-sum-4.png" alt="요약 · 경영진과 마케팅"></p>
+<p>&nbsp;</p><h3 class="nvh">자세히 · 데이터 분석가</h3><p>데이터 분석가가 판정을 다시 따라가는 화면이다. 캠페인별 효과와 구간, 감지 한계, 견고성 확인을 지표마다 펼쳐 볼 수 있다.</p>
+<p><img src="naver/dash-det-1.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-det-1.png" alt="자세히 · 데이터 분석가"></p>
+<p><img src="naver/dash-det-2.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-det-2.png" alt="자세히 · 데이터 분석가"></p>
+<p><img src="naver/dash-det-3.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-det-3.png" alt="자세히 · 데이터 분석가"></p>
+<p>&nbsp;</p><h3 class="nvh">설계와 점검</h3><p>결과를 보기 전에 정한 판정 기준과 점검 항목, 숫자의 출처를 모았다.</p>
+<p><img src="naver/dash-des-1.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-des-1.png" alt="설계와 점검"></p>
+<p><img src="naver/dash-des-2.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-des-2.png" alt="설계와 점검"></p>
+<p>&nbsp;</p><h3 class="nvh">팀 대시보드(제출본) · 개요, 누구에게 보낼까, 홀드아웃 계산기</h3><p>팀이 제출한 대시보드의 첫 화면이다. 네 분야의 판정, 다음 캠페인에 보낼 가구 우선순위, 홀드아웃 계산기를 담았다.</p>
+<p><img src="naver/dash-team-overview-1.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-overview-1.png" alt="팀 대시보드(제출본) · 개요, 누구에게 보낼까, 홀드아웃 계산기"></p>
+<p><img src="naver/dash-team-overview-2.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-overview-2.png" alt="팀 대시보드(제출본) · 개요, 누구에게 보낼까, 홀드아웃 계산기"></p>
+<p><img src="naver/dash-team-overview-3.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-overview-3.png" alt="팀 대시보드(제출본) · 개요, 누구에게 보낼까, 홀드아웃 계산기"></p>
+<p>&nbsp;</p><h3 class="nvh">팀 대시보드(제출본) · 쿠폰 효과 분석</h3><p>캠페인 25개의 판정 표와 검증 결과를 분야별로 볼 수 있다.</p>
+<p><img src="naver/dash-team-detail-1.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-detail-1.png" alt="팀 대시보드(제출본) · 쿠폰 효과 분석"></p>
+<p><img src="naver/dash-team-detail-2.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-detail-2.png" alt="팀 대시보드(제출본) · 쿠폰 효과 분석"></p>
+<p><img src="naver/dash-team-detail-3.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-detail-3.png" alt="팀 대시보드(제출본) · 쿠폰 효과 분석"></p>
+<p><img src="naver/dash-team-detail-4.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-detail-4.png" alt="팀 대시보드(제출본) · 쿠폰 효과 분석"></p>
+<p><img src="naver/dash-team-detail-5.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-detail-5.png" alt="팀 대시보드(제출본) · 쿠폰 효과 분석"></p>
+<p>&nbsp;</p><h3 class="nvh">팀 대시보드(제출본) · 제언</h3><p>다음 캠페인 설계 제언과 받는 사람별 할 일이다.</p>
+<p><img src="naver/dash-team-rec-1.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-rec-1.png" alt="팀 대시보드(제출본) · 제언"></p>
+<p><img src="naver/dash-team-rec-2.png" data-blog="https://kxetra.github.io/assets/img/posts/2026-12-coupon-campaign-holdout/dash-team-rec-2.png" alt="팀 대시보드(제출본) · 제언"></p></div></div>
+<style>#nvbody img{max-width:100%;border:1px solid var(--g1);border-radius:8px}#nvbody h2{color:var(--v9)}#nvbody h3{color:var(--v7);margin-top:1.4em}</style>
+<script>
+document.getElementById("nvcopy").addEventListener("click",async e=>{
+ const c=document.getElementById("nvbody").cloneNode(true);
+ c.querySelectorAll("img").forEach(i=>{i.src=i.dataset.blog;i.removeAttribute("data-blog");i.style.maxWidth="100%"});
+ const F="'Noto Sans KR','Noto Sans CJK KR','Pretendard',sans-serif";
+ c.querySelectorAll("p,h2,h3").forEach(x=>x.style.fontFamily=F);
+ const h=c.innerHTML, t=c.innerText;
+ try{await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([h],{type:"text/html"}),"text/plain":new Blob([t],{type:"text/plain"})})]);e.target.textContent="복사됨 · 네이버에 붙여 넣기"}
+ catch(err){const d=document.createElement("div");d.contentEditable=true;d.innerHTML=h;document.body.appendChild(d);const r=document.createRange();r.selectNodeContents(d);const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand("copy");d.remove();e.target.textContent="복사됨 · 네이버에 붙여 넣기"}
+});
+</script>
+</section>
+</main>
+<footer>이 화면은 더블클릭으로 열리고 인터넷 연결 없이 그려진다. 그림의 숫자는 모두 data.js에서 읽는다.</footer>
+<div id="tip" role="tooltip"></div>
+
+<script src="data.js"></script>
+<script>
+// ───────────── 공통 도구 ─────────────
+const D = window.DASH, NS = "http://www.w3.org/2000/svg";
+// 그림 색: 딥 바이올렛 단계 + 진한 회색 (그림에는 일렉트릭 바이올렛을 쓰지 않는다)
+const C = {v9:"#2E1A5C",v7:"#4B2C8A",v5:"#6E4FB3",v3:"#A391D4",v1:"#E3DCF3",g:"#6E6E7C",g2:"#B9B9C4",g1:"#ECECF1",ink:"#1E1A2B"};
+const $ = id => document.getElementById(id);
+const f1 = x => (x>0?"+":"") + x.toFixed(1);                 // 부호 붙인 소수 한 자리
+const el = (tag, a={}, p) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
+const txt = (p, x, y, s, a={}) => { const t = el("text", {x, y, "font-size":12, ...a}, p); t.textContent = s; return t; };
+const lin = (d0, d1, r0, r1) => v => r0 + (v-d0)/(d1-d0)*(r1-r0);   // 선형 눈금
+const tip = $("tip");
+function showTip(ev, html){ tip.innerHTML = html; tip.style.opacity = 1;
+  const w = tip.offsetWidth, h = tip.offsetHeight; let x = ev.clientX+12, y = ev.clientY+12;
+  if (x+w > innerWidth-6) x = ev.clientX-w-12; if (y+h > innerHeight-6) y = ev.clientY-h-12;
+  tip.style.left = x+"px"; tip.style.top = y+"px"; }
+const hideTip = () => tip.style.opacity = 0;
+function hover(n, html){ n.addEventListener("mousemove", e => showTip(e, html())); n.addEventListener("mouseleave", hideTip);
+  n.addEventListener("touchstart", e => showTip(e.touches[0], html()), {passive:true}); }
+// 그림 폭 = 카드 폭(최대 기본값). 휴대폰에서도 글자가 12px 그대로 보이게
+const wid = (id, def) => Math.max(320, Math.min(def, $(id).parentElement.clientWidth - 28));
+function clear(svg, w, h){ svg.innerHTML = ""; svg.setAttribute("viewBox", `0 0 ${w} ${h}`); return svg; }
+function xAxis(g, sc, ticks, y, fmt=v=>v, label){ const a = el("g", {class:"ax"}, g);
+  // 12-20 22시: 첫 눈금 글자는 오른쪽으로, 마지막 눈금 글자는 왼쪽으로 붙여 y축 0 글자와 겹치거나 그림 밖으로 나가지 않게 한다
+  ticks.forEach((t,i) => { el("line", {x1:sc(t), x2:sc(t), y1:y, y2:y+4}, a); txt(a, sc(t), y+16, fmt(t), {"text-anchor": i===0 && ticks.length>2 ? "start" : i===ticks.length-1 && ticks.length>2 ? "end" : "middle"}); });
+  if (label) txt(a, (sc(ticks[0])+sc(ticks[ticks.length-1]))/2, y+32, label, {"text-anchor":"middle"}); }
+function yAxis(g, sc, ticks, x, fmt=v=>v, x2){ const a = el("g", {class:"ax"}, g);
+  ticks.forEach(t => { el("line", {x1:x, x2:x2??x, y1:sc(t), y2:sc(t), class:"grd"}, a); txt(a, x-6, sc(t)+4, fmt(t), {"text-anchor":"end"}); }); }
+
+// ───────────── 상태와 교차 강조 ─────────────
+const S = {metric:"sales", sort:"effect", sel:23};
+const judged = m => D.rows.filter(r => r.metric === m && r.judged);
+const M = id => D.metrics.find(m => m.id === id);
+const VCOL = {"효과 있음":C.v9, "음의 효과":C.g, "효과 확인 못 함":C.v3, "판정 보류":"#fff"};
+function select(c){ S.sel = c; drawForest(); drawHeat(); drawDumb(); drawScatter(); drawTable(); }
+
+// ───────────── 결론과 핵심 숫자 (모두 숫자 파일에서) ─────────────
+$("stamp").textContent = D.stamp;
+const H = D.headline, cs = D.counts.sales, nS = judged("sales").length;
+$("answer").innerHTML = `<div class="acards">
+<div class="ac dk"><div class="h">결론</div><div class="b">확인된 캠페인<br>25개 중 ${cs["효과 있음"]}개</div><div class="t">지금 보내는 방식으로는 ±${D.dl_median.sales.toFixed(2)}%보다 작은 쿠폰 캠페인 효과를 0과 구분할 수 없다. 효과가 없다는 뜻이 아니라 측정할 수 없게 보냈다는 뜻이다.</div></div>
+<div class="ac"><div class="h">이유 세 가지</div><div class="b">출발선 · 중복 · 규모</div><div class="t">쿠폰을 받은 가구가 원래 더 사던 가구였고(25개 모두), 받은 가구의 ${(D.pop.multi/D.pop.received*100).toFixed(0)}%가 캠페인을 겹쳐 받았으며, 캠페인당 받은 가구가 적었다.</div></div>
+<div class="ac"><div class="h">처방</div><div class="b">200가구 무작위 제외</div><div class="t">다음 캠페인의 발송 명단에서 200가구를 무작위로 빼 두면, 추가 집행비 0원으로 ${D.mde.h200.toFixed(2)}% 이상의 매출 변화를 측정할 수 있다.</div></div>
+</div><p class="who">이 결론의 대상: 식료품 체인의 핵심 고객 1,077가구, 받은 가구가 30가구 이상인 캠페인 25개</p>`;
+const up = judged("sales").filter(r=>r.bt>r.bc).length, ovl = D.pop.multi/D.pop.received*100;
+const cards = [
+  ["매출 효과가 확인된 캠페인", `${cs["효과 있음"]}<small> / ${nS}</small>`, `성공 기준: 25개 중 <b>3개 이상</b>`, `기준보다 ${3-cs["효과 있음"]}개 적음`],
+  ["매출 감지 한계(중앙값)", `±${D.dl_median.sales.toFixed(2)}<small>%</small>`, `확인된 유일한 효과는 <b>+13.6%</b>`, `이보다 작은 효과는 0과 구분 불가`],
+  ["받은 가구가 원래 더 산 캠페인", `${up}<small> / ${nS}</small>`, `무작위로 나눴다면 <b>약 절반(12~13개)</b>`, `기대보다 +${up-12}개`],
+  ["같은 기간 겹쳐 받은 가구", `${D.pop.multi.toLocaleString()}<small> / ${D.pop.received.toLocaleString()}</small>`, `목표: 한 기간에 <b>캠페인 하나</b>`, `받은 가구의 ${ovl.toFixed(0)}%`],
+  ["200가구 제외 시 최소 검출 효과", `${D.mde.h200.toFixed(2)}<small>%</small>`, `지금 방식(171 대 171) <b>${D.mde.past.toFixed(2)}%</b>`, `${(D.mde.past-D.mde.h200).toFixed(2)}%p 좁아짐`],
+  ["예측 상위 20%의 반응 포착", `${(D.ml.capture20*100).toFixed(1)}<small>%</small>`, `무작위로 고르면 <b>20%</b>`, `${(D.ml.capture20/0.2).toFixed(1)}배 · AUC ${D.ml.auc.toFixed(3)}`],
+];
+$("kpis").innerHTML = cards.map(([l,v,c,d]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="c">${c}</div><span class="d">${d}</span></div>`).join("");
+$("why1").textContent = `잡아낼 수 있는 최소 효과가 ${D.mde.past.toFixed(2)}%에서 ${D.mde.h200.toFixed(2)}%로 좁아진다`;
+$("why2").textContent = `쿠폰을 받은 ${D.pop.received.toLocaleString()}가구 중 ${D.pop.multi}가구가 겹쳐 받아 캠페인별 몫을 나눌 수 없었다`;
+$("why3").textContent = `예측 상위 20%에 실제 반응의 ${Math.round(D.ml.capture20*100)}%가 모인다(캠페인별, 모두 합치면 ${Math.round(D.gains[2][1])}%)`;
+$("ovl").textContent = ovl.toFixed(0)+"%"; $("cap").textContent = Math.round(D.ml.capture20*100)+"%";
+["t2","t3","t4","t5","t6","t7","t8"].forEach((id,i) => $(id).textContent = H[["dumb","mde","gains","heat","scatter","calib","robust"][i]]);
+
+// ───────────── 그림 1. 포레스트 플롯 ─────────────
+function segs(id, opts, key, after){ const box = $(id);
+  box.innerHTML = opts.map(([v,l]) => `<button aria-pressed="${S[key]===v}" data-v="${v}">${l}</button>`).join("");
+  box.onclick = e => { const v = e.target.dataset.v; if (!v) return; S[key] = v;
+    [...box.children].forEach(b => b.setAttribute("aria-pressed", b.dataset.v===v)); after(); }; }
+segs("metricSeg", D.metrics.map(m=>[m.id,m.short]), "metric", () => { drawForest(); drawHeat(); drawTable(); });
+segs("sortSeg", [["effect","효과 순"],["c","캠페인 번호"]], "sort", drawForest);
+function drawForest(){
+  const m = M(S.metric), rows = judged(S.metric).slice(), cnt = D.counts[S.metric];
+  rows.sort(S.sort==="c" ? (a,b)=>a.c-b.c : (a,b)=>b.e-a.e);
+  const W = wid("forest", 900), rh = 20, top = 24, H = top + rows.length*rh + 42, L = 82, R = W-14;
+  const svg = clear($("forest"), W, H);
+  const lo = Math.min(...rows.map(r=>Math.min(r.lo,-r.dl))), hi = Math.max(...rows.map(r=>Math.max(r.hi,r.dl)));
+  const pad = (hi-lo)*.04, x = lin(lo-pad, hi+pad, L, R), step = (hi-lo)>60?20:(hi-lo)>24?10:5;
+  const ticks = []; for (let t = Math.ceil((lo-pad)/step)*step; t <= hi+pad; t += step) ticks.push(t);
+  ticks.forEach(t => el("line", {x1:x(t), x2:x(t), y1:top-6, y2:top+rows.length*rh, class:"grd"}, svg));
+  el("line", {x1:x(0), x2:x(0), y1:top-8, y2:top+rows.length*rh, stroke:C.g, "stroke-width":1.3}, svg);
+  txt(svg, L, 13, `${m.name}의 변화(${m.unit})`, {fill:C.g});
+  rows.forEach((r,i) => { const y = top + i*rh + rh/2, g = el("g", {}, svg);
+    if (r.c === S.sel) el("rect", {x:0, y:y-rh/2, width:W, height:rh, class:"sel-row"}, g);
+    el("rect", {x:x(-r.dl), y:y-6, width:x(r.dl)-x(-r.dl), height:12, fill:C.g1, rx:2}, g);
+    el("line", {x1:x(r.lo), x2:x(r.hi), y1:y, y2:y, stroke: r.verdict==="판정 보류"?C.g:C.v5, "stroke-width":2, "stroke-linecap":"round"}, g);
+    el("circle", {cx:x(r.e), cy:y, r: r.verdict==="효과 있음"?6.5:4.5, fill:VCOL[r.verdict], stroke: r.verdict==="판정 보류"?C.g:"#fff", "stroke-width":2}, g);
+    // 효과 있음은 값을 그림 위에 바로 적되, 오른쪽 공간이 없으면 왼쪽에 적는다
+    if (r.verdict==="효과 있음") { const right = x(r.hi)+150 < W; txt(g, right ? x(r.hi)+6 : x(r.lo)-6, y+4, `${f1(r.e)}${m.unit} 효과 있음`, {"font-weight":800, fill:C.v9, "text-anchor": right?"start":"end"}); }
+    txt(g, L-8, y+4, `캠페인 ${r.c}`, {"text-anchor":"end", "font-weight": r.c===S.sel?800:400});
+    const hit = el("rect", {x:0, y:y-rh/2, width:W, height:rh, class:"hit"}, g);
+    hover(hit, () => `<b>캠페인 ${r.c}</b> · 유형 ${r.type} · ${r.weeks}주<br>효과 <b>${f1(r.e)}${m.unit}</b> [${f1(r.lo)}, ${f1(r.hi)}]<br>위약 ${f1(r.pe)} [${f1(r.plo)}, ${f1(r.phi)}] · 감지 한계 ±${r.dl.toFixed(1)}<br>받은 ${r.nt} · 비교 ${r.nc}가구<br>판정: <b>${r.verdict}</b>`);
+    hit.addEventListener("click", () => select(r.c)); });
+  xAxis(svg, x, ticks, top + rows.length*rh + 4, t=>t>0?"+"+t:t);
+  $("t1").textContent = `${m.short}: 캠페인 ${rows.length}개 중 효과 있음 ${cnt["효과 있음"]}개, 확인 못 함 ${cnt["효과 확인 못 함"]}개, 음의 효과 ${cnt["음의 효과"]}개, 판정 보류 ${cnt["판정 보류"]}개`;
+}
+
+// ───────────── 그림 5. 하이라이트 표 ─────────────
+function drawHeat(){
+  const camps = judged("sales").map(r=>r.c).sort((a,b)=>a-b);
+  const W = wid("heat", 760), L = 80, top = 34, cw = (W-L-6)/5, rh = 19, H = top + camps.length*rh + 6;
+  const svg = clear($("heat"), W, H);
+  D.metrics.forEach((m,j) => { txt(svg, L+j*cw+cw/2, top-12, m.short, {"text-anchor":"middle", "font-weight": m.id===S.metric?800:400, fill: m.id===S.metric?C.v9:C.g});
+    if (m.id===S.metric) el("rect", {x:L+j*cw+1, y:top-2, width:cw-2, height:camps.length*rh+4, fill:"none", stroke:C.v7, "stroke-width":1.5, rx:3}, svg); });
+  camps.forEach((c,i) => { const y = top + i*rh;
+    txt(svg, L-6, y+13, `캠페인 ${c}`, {"text-anchor":"end", "font-weight": c===S.sel?800:400});
+    if (c===S.sel) el("rect", {x:2, y, width:W-4, height:rh, fill:"none", stroke:C.v5, "stroke-width":1.2, rx:3}, svg);
+    D.metrics.forEach((m,j) => { const r = D.rows.find(r => r.c===c && r.metric===m.id);
+      const fill = {"효과 있음":C.v9, "음의 효과":C.g, "효과 확인 못 함":C.v1, "판정 보류":"#fff"}[r.verdict];
+      const cell = el("rect", {x:L+j*cw+3, y:y+2, width:cw-6, height:rh-4, rx:3, fill, stroke: r.verdict==="판정 보류"?C.g2:"none", "stroke-dasharray": r.verdict==="판정 보류"?"3 2":""}, svg);
+      // 색만으로 구분하지 않도록 글자도 쓴다
+      if (r.verdict==="효과 있음") txt(svg, L+j*cw+cw/2, y+13, "효과 ▲", {"text-anchor":"middle", fill:"#fff", "font-weight":800, "font-size":11});
+      if (r.verdict==="음의 효과") txt(svg, L+j*cw+cw/2, y+13, "음 ▼", {"text-anchor":"middle", fill:"#fff", "font-weight":800, "font-size":11});
+      cell.style.cursor = "pointer";
+      hover(cell, () => `<b>캠페인 ${c} · ${m.name}</b><br>${f1(r.e)}${m.unit} [${f1(r.lo)}, ${f1(r.hi)}]<br>판정: <b>${r.verdict}</b>`);
+      cell.addEventListener("click", () => { S.metric = m.id; [...$("metricSeg").children].forEach(b => b.setAttribute("aria-pressed", b.dataset.v===m.id)); select(c); }); }); });
+  const tot = v => D.metrics.reduce((s,m)=>s+D.counts[m.id][v],0);
+  $("heatLegend").innerHTML = `<span><i style="background:${C.v9}"></i>효과 있음 ${tot("효과 있음")}</span><span><i style="background:${C.v1}"></i>효과 확인 못 함 ${tot("효과 확인 못 함")}</span><span><i style="background:${C.g}"></i>음의 효과 ${tot("음의 효과")}</span><span><i style="background:#fff;border:1px dashed ${C.g2}"></i>판정 보류 ${tot("판정 보류")}</span>`;
+}
+
+// ───────────── 그림 2. 덤벨 차트 ─────────────
+function drawDumb(){
+  const rows = judged("sales").slice().sort((a,b)=>(b.bt/b.bc)-(a.bt/a.bc));
+  const W = wid("dumb", 600), L = 82, R = W-50, top = 24, rh = 17, H = top + rows.length*rh + 40;
+  // 12-20 22시: 막대가 아니라 점이라 0에서 시작하지 않는다. 값이 있는 범위만 그려 빈 공간을 없앤다
+  const mn = Math.floor(Math.min(...rows.map(r=>r.bc))/10)*10, mx = Math.ceil(Math.max(...rows.map(r=>r.bt))/10)*10;
+  const svg = clear($("dumb"), W, H), x = lin(mn, mx, L, R);
+  const ticks = []; for (let t=mn; t<=mx; t+=(mx-mn>60?20:10)) ticks.push(t);
+  ticks.forEach(t => el("line", {x1:x(t), x2:x(t), y1:top-4, y2:top+rows.length*rh, class:"grd"}, svg));
+  txt(svg, x(rows[0].bc), 13, "비교 가구", {fill:C.g, "text-anchor":"middle"});
+  txt(svg, x(rows[0].bt), 13, "받은 가구", {fill:C.v9, "text-anchor":"middle", "font-weight":800});
+  rows.forEach((r,i) => { const y = top + i*rh + rh/2, g = el("g", {}, svg);
+    if (r.c===S.sel) el("rect", {x:0, y:y-rh/2, width:W, height:rh, class:"sel-row"}, g);
+    el("line", {x1:x(r.bc), x2:x(r.bt), y1:y, y2:y, stroke:C.v3, "stroke-width":2}, g);
+    el("circle", {cx:x(r.bc), cy:y, r:4.5, fill:C.v3, stroke:"#fff", "stroke-width":1.5}, g);
+    el("circle", {cx:x(r.bt), cy:y, r:5, fill:C.v9, stroke:"#fff", "stroke-width":1.5}, g);
+    txt(g, L-8, y+4, `캠페인 ${r.c}`, {"text-anchor":"end", "font-weight": r.c===S.sel?800:400});
+    txt(g, x(r.bt)+8, y+4, `×${(r.bt/r.bc).toFixed(2)}`, {fill:C.g, "font-size":11});
+    const hit = el("rect", {x:0, y:y-rh/2, width:W, height:rh, class:"hit"}, g);
+    hover(hit, () => `<b>캠페인 ${r.c}</b> 기준 구간 주간 매출<br>받은 가구 <b>${r.bt.toFixed(1)}</b> · 비교 가구 ${r.bc.toFixed(1)}달러<br>받은 가구가 <b>${(r.bt/r.bc).toFixed(2)}배</b>`);
+    hit.addEventListener("click", () => select(r.c)); });
+  xAxis(svg, x, ticks, top+rows.length*rh+4, t=>t, "가구당 주간 매출(달러)");
+}
+
+// ───────────── 그림 6. 산점도 (맞춤 곡선은 숫자 파일의 값) ─────────────
+function drawScatter(){
+  const rows = judged("sales"), F = D.fit;
+  const W = wid("scatter", 600), H = 300, L = 46, R = W-14, T = 12, B = H-42;
+  const svg = clear($("scatter"), W, H), lx = lin(Math.log10(25), Math.log10(1000), L, R), x = n => lx(Math.log10(n));
+  const ymax = Math.ceil(Math.max(...rows.map(r=>r.dl))/5)*5, y = lin(0, ymax, B, T), yt = []; for (let t=0; t<=ymax; t+=5) yt.push(t);
+  yAxis(svg, y, yt, L, t=>"±"+t, R); xAxis(svg, x, [30,50,100,200,500,1000], B, t=>t, "받은 가구 수(로그 눈금)");
+  el("path", {d: "M"+F.curve.map(([n,v])=>x(n).toFixed(1)+","+y(v).toFixed(1)).join("L"), fill:"none", stroke:C.v5, "stroke-width":2, "stroke-dasharray":"5 4"}, svg);
+  const rs = lin(0, Math.max(...rows.map(r=>r.nc)), 4, 11);
+  rows.forEach(r => { const on = r.c===S.sel;
+    const c = el("circle", {cx:x(r.nt), cy:y(r.dl), r:rs(r.nc), fill: on?C.v9:C.v3, "fill-opacity": on?1:.85, stroke:"#fff", "stroke-width":2}, svg);
+    if (on || r.c===2) txt(svg, x(r.nt)+rs(r.nc)+4, y(r.dl)+4, `캠페인 ${r.c}`, {"font-weight":800, fill:C.v9});
+    c.style.cursor = "pointer";
+    hover(c, () => `<b>캠페인 ${r.c}</b><br>받은 ${r.nt} · 비교 ${r.nc}가구<br>감지 한계 <b>±${r.dl.toFixed(1)}%</b>`);
+    c.addEventListener("click", () => select(r.c)); });
+  $("scFit").innerHTML = `맞춤 k = <b>${F.k.toFixed(0)}</b>, 비교 가구 중앙값 ${F.ctl}, R² = <b>${F.r2.toFixed(2)}</b>. 가구 수가 감지 한계 차이의 절반 남짓을 설명한다.`;
+}
+
+// ───────────── 그림 3. 홀드아웃 계산기 ─────────────
+function drawMDE(){
+  const h = +$("hold").value, cur = D.mde.curve.find(p=>p[0]===h)[1];
+  $("holdV").textContent = h + "가구";
+  const W = wid("mde", 600), H = 250, L = 46, R = W-14, T = 12, B = H-42;
+  const svg = clear($("mde"), W, H), x = lin(30, 538, L, R), y = lin(0, 25, B, T);
+  yAxis(svg, y, [0,5,10,15,20,25], L, t=>t+"%", R); xAxis(svg, x, [50,100,200,300,400,500], B, t=>t, "무작위로 빼 둘 가구 수");
+  el("path", {d: "M"+D.mde.curve.filter((p,i)=>i%2===0).map(([v,m])=>x(v).toFixed(1)+","+y(m).toFixed(1)).join("L"), fill:"none", stroke:C.v7, "stroke-width":2}, svg);
+  el("line", {x1:L, x2:R, y1:y(D.mde.past), y2:y(D.mde.past), stroke:C.g, "stroke-dasharray":"4 4"}, svg);
+  txt(svg, R, y(D.mde.past)-6, `지금 방식(171 대 171) ${D.mde.past.toFixed(2)}%`, {"text-anchor":"end", fill:C.g});
+  el("line", {x1:x(h), x2:x(h), y1:B, y2:y(cur), stroke:C.v5, "stroke-dasharray":"2 3"}, svg);
+  el("circle", {cx:x(h), cy:y(cur), r:6.5, fill:C.v9, stroke:"#fff", "stroke-width":2}, svg);
+  txt(svg, x(h)+(h>420?-10:10), y(cur)+22, cur.toFixed(2)+"%", {"font-weight":800, "font-size":15, fill:C.v9, "text-anchor":h>420?"end":"start"});
+  const ov = el("rect", {x:L, y:T, width:R-L, height:B-T, class:"hit"}, svg);
+  ov.addEventListener("click", ev => { const p = svg.getBoundingClientRect(), vx = (ev.clientX-p.left)*W/p.width;
+    $("hold").value = Math.round(Math.min(538, Math.max(30, 30 + (vx-L)/(R-L)*508))); drawMDE(); });
+  hover(ov, () => `빼 둘 가구 <b>${h}</b> → 최소 검출 효과 <b>${cur.toFixed(2)}%</b><br>쿠폰을 받는 가구 ${D.pop.core-h}`);
+  $("mdeOut").innerHTML = `<b>${h}</b>가구를 빼 두면 <b>${cur.toFixed(2)}%</b> 이상의 효과를 잡을 수 있다(지금 방식보다 ${(D.mde.past-cur).toFixed(2)}%p 좁음). 쿠폰은 나머지 ${D.pop.core-h}가구에 그대로 간다.`;
+}
+$("hold").addEventListener("input", drawMDE);
+
+// ───────────── 그림 4. 누적 이득 곡선 ─────────────
+function drawGains(){
+  const k = +$("topk").value, p = D.gains[k/10];
+  $("topkV").textContent = k + "%";
+  const W = wid("gains", 900), H = Math.min(240, Math.max(200, W*0.3)), L = 46, R = W-14, T = 12, B = H-42;
+  const svg = clear($("gains"), W, H), x = lin(0,100,L,R), y = lin(0,100,B,T);
+  yAxis(svg, y, [0,25,50,75,100], L, t=>t+"%", R); xAxis(svg, x, [0,20,40,60,80,100], B, t=>t+"%", "예측 점수 상위 몇 %를 고르나");
+  el("line", {x1:x(0), y1:y(0), x2:x(100), y2:y(100), stroke:C.g, "stroke-dasharray":"4 4"}, svg);
+  // 무작위 선 이름은 선 아래 오른쪽 빈 곳에 둔다(곡선·점과 겹치지 않게)
+  txt(svg, x(88), y(70), "무작위로 고를 때", {fill:C.g, "text-anchor":"end"});
+  const pts = D.gains.map(q=>x(q[0]).toFixed(1)+","+y(q[1]).toFixed(1));
+  el("path", {d:"M"+pts.join("L")+`L${x(100)},${y(0)}L${x(0)},${y(0)}Z`, fill:C.v1, "fill-opacity":.75}, svg);
+  el("path", {d:"M"+pts.join("L"), fill:"none", stroke:C.v7, "stroke-width":2.2}, svg);
+  el("line", {x1:x(p[0]), x2:x(p[0]), y1:B, y2:y(p[1]), stroke:C.v5, "stroke-dasharray":"2 3"}, svg);
+  el("circle", {cx:x(p[0]), cy:y(p[1]), r:6.5, fill:C.v9, stroke:"#fff", "stroke-width":2}, svg);
+  txt(svg, x(p[0])+10, y(p[1])+20, Math.round(p[1])+"%", {"font-weight":800, "font-size":15, fill:C.v9});
+  D.gains.slice(1).forEach((q,i) => { const c = el("circle", {cx:x(q[0]), cy:y(q[1]), r:10, class:"hit"}, svg);
+    hover(c, () => `상위 <b>${(i+1)*10}%</b> → 실제 반응의 <b>${q[1].toFixed(0)}%</b><br>무작위면 ${(i+1)*10}%`);
+    c.addEventListener("click", () => { $("topk").value = (i+1)*10; drawGains(); }); });
+  $("gainOut").innerHTML = `예측 점수 상위 <b>${k}%</b>의 가구에만 보내도 실제 쿠폰 사용의 <b>${Math.round(p[1])}%</b>가 그 안에 들어 있다(무작위의 ${(p[1]/k).toFixed(1)}배). 캠페인마다 따로 고르면 상위 20%에서 ${Math.round(D.ml.capture20*100)}%다.`;
+}
+$("topk").addEventListener("input", drawGains);
+
+// ───────────── 그림 7. 보정 곡선 ─────────────
+function drawCalib(){
+  const W = wid("calib", 600), H = 280, L = 46, R = W-14, T = 12, B = H-42;
+  const svg = clear($("calib"), W, H), mx = Math.ceil(Math.max(...D.deciles.map(d=>Math.max(d.pred_mean,d.actual)))*10)/10;
+  const x = lin(0,mx,L,R), y = lin(0,mx,B,T), tk = []; for (let t=0; t<=mx+1e-9; t+=0.1) tk.push(+t.toFixed(1));
+  yAxis(svg, y, tk, L, t=>Math.round(t*100)+"%", R); xAxis(svg, x, tk, B, t=>Math.round(t*100)+"%", "예측한 반응률");
+  el("line", {x1:x(0), y1:y(0), x2:x(mx), y2:y(mx), stroke:C.g, "stroke-dasharray":"4 4"}, svg);
+  txt(svg, x(mx*.55), y(mx*.55)-10, "예측 = 실제", {fill:C.g, "text-anchor":"end"});
+  el("path", {d:"M"+D.deciles.map(d=>x(d.pred_mean).toFixed(1)+","+y(d.actual).toFixed(1)).join("L"), fill:"none", stroke:C.v5, "stroke-width":2}, svg);
+  D.deciles.forEach(d => { const over = d.pred_mean - d.actual > 0.05;
+    const c = el("circle", {cx:x(d.pred_mean), cy:y(d.actual), r:6, fill: over?C.v9:C.v3, stroke:"#fff", "stroke-width":2}, svg);
+    if (d.decile===6 || d.decile===8) txt(svg, x(d.pred_mean)+9, y(d.actual)+16, `${d.decile}분위: 예측 ${Math.round(d.pred_mean*100)}% · 실제 ${Math.round(d.actual*100)}%`, {fill:C.v9, "font-weight":800, "font-size":11.5});
+    hover(c, () => `<b>${d.decile}분위</b> (${d.n}쌍)<br>예측 ${(d.pred_mean*100).toFixed(1)}% · 실제 <b>${(d.actual*100).toFixed(1)}%</b>`); });
+}
+
+// ───────────── 그림 8. 강건성 비교 ─────────────
+function drawRobust(){
+  const r = D.rows.find(r=>r.c===23 && r.metric==="sales");
+  const est = [["주 분석(핵심 고객)", r.e, r.lo, r.hi, `받은 ${r.nt} · 비교 ${r.nc}가구. 판정 ${r.verdict}`],
+               ["2,500가구 전체", r.ae, r.alo, r.ahi, `같은 계산을 전체 가구로. 위약 검정 실패 → 참고 판정 ${r.allv}`],
+               ["추세가 비슷한 짝", r.me, r.mlo, r.mhi, `캠페인 직전 흐름이 비슷한 가구와 비교. 받은 사례가 ${r.mn}개뿐이라 구간이 넓다`]];
+  const W = wid("robust", 900), L = 140, R = W-14, top = 18, rh = 34, H = top + est.length*rh + 38;
+  const svg = clear($("robust"), W, H), x = lin(-35, 85, L, R);
+  [-20,0,20,40,60,80].forEach(t => el("line", {x1:x(t), x2:x(t), y1:top, y2:top+est.length*rh, class:"grd"}, svg));
+  el("line", {x1:x(0), x2:x(0), y1:top, y2:top+est.length*rh, stroke:C.g, "stroke-width":1.3}, svg);
+  est.forEach(([n,e,lo,hi,note],i) => { const y = top + i*rh + rh/2;
+    txt(svg, L-8, y+4, n, {"text-anchor":"end", "font-weight": i===0?800:400});
+    el("line", {x1:x(Math.max(lo,-35)), x2:x(Math.min(hi,85)), y1:y, y2:y, stroke: lo>0?C.v9:C.v3, "stroke-width":2.5, "stroke-linecap":"round"}, svg);
+    el("circle", {cx:x(e), cy:y, r:6, fill: lo>0?C.v9:C.v3, stroke:"#fff", "stroke-width":2}, svg);
+    txt(svg, x(e), y-11, `${f1(e)}% [${f1(lo)}, ${f1(hi)}]`, {"text-anchor":"middle", "font-size":11, "font-weight":700, fill:C.v9});
+    const hit = el("rect", {x:0, y:y-rh/2, width:W, height:rh, class:"hit"}, svg);
+    hover(hit, () => `<b>캠페인 23 · ${n}</b><br>${f1(e)}% [${f1(lo)}, ${f1(hi)}]<br>${note}`); });
+  xAxis(svg, x, W < 520 ? [-20,0,40,80] : [-20,0,20,40,60,80], top+est.length*rh+2, t=>t>0?"+"+t:t, "캠페인 23 매출 효과(%)와 95% 구간");
+  const vs = ["효과 있음","효과 확인 못 함","판정 보류","음의 효과"], fills = {"효과 있음":C.v9,"효과 확인 못 함":C.v1,"판정 보류":C.g1,"음의 효과":C.g};
+  const W2 = wid("robust2", 900), L2 = 140, R2 = W2-14, s2 = clear($("robust2"), W2, 100), x2 = lin(0,25,L2,R2);
+  [["핵심 고객 1,077가구", D.counts.sales], ["2,500가구 전체", D.all_counts]].forEach(([n,cnt],i) => { const y = 6 + i*30; let acc = 0;
+    txt(s2, L2-8, y+15, n, {"text-anchor":"end"});
+    vs.forEach(v => { const c = cnt[v]||0; if (!c) return;
+      const rc = el("rect", {x:x2(acc)+1, y, width:x2(c)-x2(0)-2, height:22, fill:fills[v], rx:3}, s2);
+      txt(s2, x2(acc+c/2), y+15, c, {"text-anchor":"middle", "font-weight":800, fill:(v==="효과 있음"||v==="음의 효과")?"#fff":C.ink});
+      hover(rc, () => `<b>${n}</b><br>${v}: <b>${c}</b>개 / 25`); acc += c; }); });
+  const lg = el("g", {}, s2); let lx = 8, ly = 72;
+  vs.forEach(v => { const w = v.length*12 + 28; if (lx + w > W2) { lx = 8; ly += 18; }
+    el("rect", {x:lx, y:ly, width:11, height:11, rx:2, fill:fills[v], stroke:(v==="판정 보류"||v==="효과 확인 못 함")?C.g2:"none"}, lg); txt(lg, lx+15, ly+10, v); lx += w; });
+  s2.setAttribute("viewBox", `0 0 ${W2} ${ly+16}`);
+}
+
+// ───────────── 원본 표 ─────────────
+function drawTable(){
+  const m = M(S.metric), rows = judged(S.metric).slice().sort((a,b)=>a.c-b.c);
+  $("fullTable").innerHTML = `<table><tr><th>캠페인</th><th>유형</th><th>주</th><th class="n">받은</th><th class="n">비교</th><th class="n">효과(${m.unit})</th><th class="n">95% 구간</th><th class="n">위약 구간</th><th class="n">감지 한계</th><th>판정</th></tr>${
+    rows.map(r=>`<tr${r.c===S.sel?' style="background:#E3DCF3"':''}><td>${r.c}</td><td>${r.type}</td><td>${r.weeks}</td><td class="n">${r.nt}</td><td class="n">${r.nc}</td><td class="n">${f1(r.e)}</td><td class="n">${f1(r.lo)} ~ ${f1(r.hi)}</td><td class="n">${f1(r.plo)} ~ ${f1(r.phi)}</td><td class="n">±${r.dl.toFixed(1)}</td><td>${r.verdict}</td></tr>`).join("")}</table>`;
+}
+
+// ───────────── 설계와 점검 표 ─────────────
+const T = (id, head, rows) => $(id).innerHTML = `<tr>${head.map(h=>`<th>${h}</th>`).join("")}</tr>` + rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("");
+T("design", ["설계 질문", "결정", "이유"], [
+  ["누가 보고 무엇을 결정하나", "마케팅·CRM 책임자가 다음 분기 쿠폰을 어떻게 보낼지 정한다", "쿠폰 예산의 크기보다 보내는 방식이 결과를 바꾸기 때문"],
+  ["언제, 얼마나 오래 보나", "분기 계획 회의 전에 5분", "그래서 요약 화면에는 결론, 숫자 6개, 근거 3개, 결정만 둔다"],
+  ["처음 몇 초 안에 알아야 할 것", "25개 중 1개, ±8.9%, 200가구", "왼쪽 위 결론과 첫 줄 숫자 카드에 둔다"],
+  ["무엇과 비교하나", "성공 기준 3개, 무작위 배정 때의 기대치, 지금 방식의 13.6%, 무작위 선택의 20%", "비교 기준이 없는 숫자는 좋고 나쁨을 알 수 없다"],
+  ["어떤 순서, 어떤 차트", "요약 → 원인(포레스트·덤벨) → 행동(계산기·이득 곡선) → 원본 표", "질문이 차트를 정한다: 효과 크기와 구간은 포레스트, 두 값 비교는 덤벨, 규모 시나리오와 선택 효율은 선"],
+  ["두 부류가 함께 보나", "요약 화면과 자세히 화면을 나눴다", "경영진은 결정을, 분석가는 근거의 강도를 본다"],
+  ["인터랙션", "지표 선택, 캠페인 교차 강조, 툴팁(값·구간·가구 수), 계산기 슬라이더, 상위 비율 슬라이더", "설계 질문에 답하는 것만 넣었다"],
+  ["뺀 것", "주간 추이 차트, 캠페인 유형별 분해", "이번 결정에 쓰이지 않는다(글 본문에 있다)"],
+  ["화면은 언제 다시 만드나", "틀은 고정하고 숫자와 결론 문장만 숫자 파일로 바꾼다", "같은 질문을 캠페인마다 다시 보고, 같은 자리에서 비교해야 한다"],
+  ["데이터가 비거나 적을 때", "받은 가구가 30 미만인 캠페인은 판정하지 않고 표시만 한다", "적은 표본의 숫자는 크게 흔들린다"],
+]);
+T("few", ["흔한 실수", "이 화면", "결과"], [
+  ["한 화면을 넘는다", "요약 화면은 결론·숫자·근거 3개·결정으로 줄이고 나머지는 자세히 화면으로 옮겼다", "<span class='ok'>통과</span>"],
+  ["비교 기준이 없다", "숫자 카드 6개 모두 비교 기준과 차이를 함께 둔다", "<span class='ok'>통과</span>"],
+  ["너무 자세하다", "비율은 소수 한 자리, 정확한 값은 툴팁과 원본 표로", "<span class='ok'>통과</span>"],
+  ["질문에 맞지 않는 차트", "설계 문서의 질문마다 차트 하나", "<span class='ok'>통과</span>"],
+  ["단조로울까 봐 종류를 바꾼다", "같은 종류의 질문은 같은 차트", "<span class='ok'>통과</span>"],
+  ["0이 아닌 축의 막대", "막대(판정 분포)와 덤벨의 축은 0부터, 포레스트는 0을 기준선으로 표시", "<span class='ok'>통과</span>"],
+  ["모든 것을 강조", "그림마다 강조는 한 곳(효과 있음, 고른 캠페인)", "<span class='ok'>통과</span>"],
+  ["장식", "3D, 그림자, 배경 그림 없음", "<span class='ok'>통과</span>"],
+  ["색을 잘못 또는 많이 쓴다", "딥 바이올렛 단계와 진한 회색만. 판정은 색과 글자(▲▼), 모양(빈 원)을 함께 쓴다", "<span class='ok'>통과</span>"],
+  ["글자가 겹친다", "모든 그림을 데스크톱 폭과 휴대폰 폭(400px)에서 열어 겹침을 확인했다", "<span class='ok'>통과</span>"],
+]);
+T("honest", ["그림", "축 기준", "차트 종류와 질문", "표본", "색", "출처·시점"], [
+  ["1 포레스트", "0 기준선, 감지 한계 띠", "효과 크기와 불확실성", "가구 수는 툴팁, 30 미만 제외 명시", "판정을 색과 모양으로", "부제와 출처 줄"],
+  ["2 덤벨", "0부터", "두 집단의 출발선 비교", "툴팁", "두 단계", "기준 구간 17~32주"],
+  ["3 계산기", "0부터", "규모별 시나리오(선)", "1,077가구 전체", "선 하나 + 기준 회색", "식과 KP 값은 숫자 파일"],
+  ["4 누적 이득", "0~100%", "선택 효율(선)", "2,298쌍", "선 하나 + 무작위 회색", "시험 캠페인 18~25"],
+  ["5 하이라이트 표", "해당 없음", "판정 125칸", "판정한 25개만", "판정을 색과 글자로", "공식 실행"],
+  ["6 산점도", "0부터", "규모와 감지 한계의 관계", "점 크기 = 비교 가구 수", "고른 캠페인만 진하게", "R² 함께"],
+  ["7 보정 곡선", "0부터, 같은 눈금", "예측과 실제", "분위마다 가구 수", "과대 예측만 진하게", "시험 캠페인"],
+  ["8 강건성", "0 기준선, 막대 0부터", "방법별 추정 비교", "짝 사례 9개 명시", "효과만 진하게", "추가 확인(판정에는 쓰지 않음)"],
+]);
+// 숫자 파일 구조 그림
+function drawFlow(){
+  // 12-20 22시: 좁은 화면(휴대폰)에서는 상자를 세로로 쌓아 글자가 상자 밖으로 나가거나 겹치지 않게 한다
+  const W = wid("flow", 900), narrow = W < 640;
+  const box = [["결과 파일","analysis1~5.json"], ["build_dashboard_data.py","계산과 대조"], ["dashboard_data.json","+ data.js"], ["index.html","그리기만"]];
+  const bw = narrow ? W : (W-3*28)/4, bh = 56, gap = narrow ? 26 : 28;
+  const H = narrow ? 4*bh + 3*gap + 52 : 120, svg = clear($("flow"), W, H);
+  box.forEach(([a,b],i) => { const x = narrow ? 0 : i*(bw+gap), y = narrow ? i*(bh+gap) : 12;
+    el("rect", {x:x+1, y, width:bw-2, height:bh, rx:8, fill: i===2?C.v7:"#fff", stroke:C.v7, "stroke-width":1.5}, svg);
+    txt(svg, x+bw/2, y+24, a, {"text-anchor":"middle", "font-size":12, "font-weight":800, fill: i===2?"#fff":C.ink});
+    txt(svg, x+bw/2, y+42, b, {"text-anchor":"middle", "font-size":11.5, fill: i===2?"#fff":C.g});
+    if (i<3) { if (narrow) { const cx = W/2, y1 = y+bh+3; el("line", {x1:cx, x2:cx, y1, y2:y1+gap-9, stroke:C.v7, "stroke-width":2}, svg); el("path", {d:`M${cx-5},${y1+gap-9} L${cx},${y1+gap-4} L${cx+5},${y1+gap-9}Z`, fill:C.v7}, svg); }
+      else { el("line", {x1:x+bw+3, x2:x+bw+gap-6, y1:40, y2:40, stroke:C.v7, "stroke-width":2}, svg); el("path", {d:`M${x+bw+gap-6},35 L${x+bw+gap-1},40 L${x+bw+gap-6},45Z`, fill:C.v7}, svg); } } });
+  const note = "새 실행 결과가 오면 스크립트만 다시 돌린다. 화면 틀(차트 종류·순서·색)은 그대로다.";
+  if (narrow) { txt(svg, 0, H-26, "새 실행 결과가 오면 스크립트만 다시 돌린다.", {fill:C.g}); txt(svg, 0, H-8, "화면 틀(차트 종류·순서·색)은 그대로다.", {fill:C.g}); }
+  else txt(svg, 0, 100, note, {fill:C.g}); }
+
+// ───────────── 탭 ─────────────
+document.querySelector("nav").onclick = e => { const t = e.target.dataset.tab; if (!t) return;
+  document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab===t));
+  document.querySelectorAll("section.tab").forEach(s => s.hidden = s.id !== t);
+  const f = document.querySelector("#team iframe"); if (t==="team" && !f.src) f.src = f.dataset.src;
+  drawAll(); scrollTo(0,0); };
+// 숨은 탭은 폭이 0이라, 보이는 탭만 그린다
+const drawAll = () => { const vis = id => !$(id).closest("section.tab").hidden;
+  if (vis("forest")) { drawForest(); drawDumb(); drawMDE(); drawGains(); }
+  if (vis("heat")) { drawHeat(); drawScatter(); drawCalib(); drawRobust(); drawTable(); }
+  if (vis("flow")) drawFlow(); };
+drawAll();
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(drawAll, 150); });
+</script>
+</body>
+</html>

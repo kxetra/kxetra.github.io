@@ -14,6 +14,8 @@ description: 쿠폰을 보낸 뒤 매출이 올랐다면 그것은 쿠폰 덕분
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-domain.svg)
 
+![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-datamap.svg)
+
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-exec.svg)
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-opening.svg)
@@ -63,9 +65,13 @@ description: 쿠폰을 보낸 뒤 매출이 올랐다면 그것은 쿠폰 덕분
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig10-detection-limits.svg)
 **그림 5. 가로 막대 차트(Horizontal Bar Chart)**: 이보다 작은 변화는 평소의 흔들림과 구별되지 않는다. 막대 하나가 지표 하나의 <span class="kw">감지 한계</span>(캠페인 25개의 중앙값)이다. 장바구니 지표는 흔들림이 더 커서, 품목 수는 ±16.10%보다 작은 변화를 가려낼 수 없다. 예를 들어 쿠폰이 매출을 5% 올렸더라도, 이 데이터로는 그 5%를 <span class="kw">0과 구별할 수 없다</span>는 뜻이다.
 
+분석은 팀이 함께 설계한 파이프라인으로 돌렸다. 수집부터 대시보드까지의 단계를 AI 에이전트로 나눠 맡기고, 사람이 확인할 지점 네 곳을 두었다. 그래서 <span class="kw">명령 한 줄로 전체를 다시 돌릴 수 있고, 다시 돌려도 숫자가 같다</span>.
+
+![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-pipeline.svg)
+
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-b6.svg)
 
-네 분야는 지표 다섯 개(매출, 방문, 장바구니 품목 수, 장바구니 종류 수, 이탈 상태로 지낸 날의 비율)로 측정했다. 지표 다섯 개마다 캠페인 25개의 판정을 한 줄로 모았다. <span class="kw">다섯 지표 모두 '효과 확인 못 함'이 대부분</span>이다.
+네 분야는 지표 다섯 개(매출, 방문, 장바구니 품목 수, 장바구니 종류 수, 이탈 상태로 지낸 날의 비율)로 측정했다. 지표 다섯 개마다 캠페인 25개의 판정을 한 줄로 모았다. <span class="kw">다섯 지표 모두 '효과 확인 못 함'이 대부분</span>이다. 판정한 캠페인 25개 가운데 "효과 있음"은 매출 1개, 방문 0개, 장바구니 0개, 이탈 1개로, 모두 성공 기준인 3개에 못 미쳤다.
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig1-verdicts.svg)
 **그림 6. 100% 누적 가로 막대 차트(100% Stacked Bar Chart)**: 다섯 지표 모두 "효과 확인 못 함"이 대부분이다. 막대 하나가 지표 하나이고, 칸 하나가 판정한 캠페인 25개 가운데 그 판정을 받은 캠페인 수이다. 매출 지표에서 캠페인 25개는 효과 있음 1개, 확인 못 함 19개, 음의 효과 4개, 판정 보류 1개로 나뉘었다.
@@ -93,12 +99,20 @@ description: 쿠폰을 보낸 뒤 매출이 올랐다면 그것은 쿠폰 덕분
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig13-size-vs-limit.svg)
 **그림 11. 추세선이 있는 산점도(Scatter Plot with Trend Line)**: 받은 가구가 적을수록 측정할 수 있는 쿠폰 캠페인 효과의 크기가 커진다. 점 하나가 캠페인 하나다. 30가구에 보낸 캠페인 2는 <span class="kw">±28.67%</span>, 800가구가 넘는 캠페인들은 ±7.01~8.13%까지 측정할 수 있었다.
 
-쿠폰 캠페인 효과와 별개로, 머신러닝으로 쿠폰을 쓸 가구를 미리 고를 수 있는지 봤다. 점수는 "누구에게 보낼지"를, 무작위 비교는 "효과가 있었는지"를 맡는다. 점수를 순서와 확률 두 면에서 확인했다. 시험 쌍 전체를 점수 순으로 한 줄로 세우면 상위 20%가 쿠폰 사용의 63.9%를 차지해 <span class="kw">순서는 잘 맞지만, 중간 점수대는 실제보다 높게 예측한다</span>.
+쿠폰 캠페인 효과와 별개로, 머신러닝으로 쿠폰을 쓸 가구를 미리 고를 수 있는지 봤다. 점수는 "누구에게 보낼지"를, 무작위 비교는 "효과가 있었는지"를 맡는다.
+
+![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-mlflow.svg)
+
+점수를 순서와 확률 두 면에서 확인했다. 시험 쌍 전체를 점수 순으로 한 줄로 세우면 상위 20%가 쿠폰 사용의 63.9%를 차지해 <span class="kw">순서는 잘 맞지만, 중간 점수대는 실제보다 높게 예측한다</span>.
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig14-ml-gains-calibration.svg)
 **그림 12. 누적 이득 차트 · 보정 차트(Cumulative Gains · Calibration Plot)**: 순서는 잘 고르지만, 점수를 확률로 그대로 읽으면 안 된다. 왼쪽은 <span class="kw">점수</span> 높은 순으로 고를수록 쿠폰 사용을 얼마나 잡는지, 오른쪽은 예측한 확률과 실제 사용 비율이다. 중간 점수대에서는 예측 13.0%에 실제 6.1%처럼 실제보다 높게 본다. 점수는 "누구부터 보낼까"의 순서로만 쓴다.
 
-<small>AUC: 1이면 완벽하고 0.5면 무작위로 고른 것과 같다. 이 모델은 전체 0.833, 처음 받는 가구 0.747이다. 모델의 몫은 규칙보다 훨씬 낫다는 것이 아니라, 여러 신호를 한 점수로 모아 명단을 자동으로 만든다는 데 있다. 다음 캠페인은 점수를 매긴 단골 1,510가구 가운데 상위 20%인 302가구(이 가구들이 쿠폰 사용의 61.1%를 차지한다)에 먼저 보낸다. 미래 정보를 몰래 보지 않도록 설명 변수 19개는 모두 캠페인 시작 전 기록만 쓰고, 85주 전에 시작한 캠페인으로 학습해 그 뒤 캠페인 8개로 시험했다.</small>
+고르는 방법마다, 20%에게만 보낼 때 쿠폰 사용을 얼마나 잡는지 견줬다. <span class="kw">단순 규칙도 모델과 비슷하게 잡는다</span>.
+
+![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-mlcompare.svg)
+
+<small>AUC: 1이면 완벽하고 0.5면 무작위로 고른 것과 같다. 이 모델은 전체 0.833, 처음 받는 가구 0.747이다(평소 쿠폰 할인 비율 하나로 줄 세운 규칙은 0.75). 모델의 몫은 규칙보다 훨씬 낫다는 것이 아니라, 여러 신호를 한 점수로 모아 명단을 자동으로 만든다는 데 있다.</small>
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-b7.svg)
 
@@ -113,6 +127,10 @@ description: 쿠폰을 보낸 뒤 매출이 올랐다면 그것은 쿠폰 덕분
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig5-holdout-mde.svg)
 **그림 13. 라인 차트(Line Chart)**: 200~300가구만 빼 두어도 8.55~9.86%의 매출 변화를 믿을 수 있게 측정한다. 가로축은 <span class="kw">무작위로 빼 둔 가구</span> 수, 세로축은 그때 80% 확률로 잡아낼 수 있는 가장 작은 매출 변화다. 점선은 지난 캠페인 규모로 잡을 수 있던 13.61%이다.
 
+같은 계산을 홀드아웃 계산기로 만들어, 더 작은 효과를 잡으려면 몇 가구를 남겨야 하는지도 정리했다. <span class="kw">계산기가 알려 주는 것은 효과의 크기가 아니라, 몇 가구를 남겨야 몇 %까지 잡을 수 있는가다</span>.
+
+![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-holdcalc.svg)
+
 다음 캠페인의 쿠폰 캠페인 효과를 측정할 수 있게 보내는 순서를 네 단계로 정리했다. <span class="kw">추가 집행비 없이 발송 명단을 정하는 방식만 바꾼다</span>.
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig6-measurable-flow.svg)
@@ -126,9 +144,17 @@ description: 쿠폰을 보낸 뒤 매출이 올랐다면 그것은 쿠폰 덕분
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-ask.svg)
 
+![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-b10.svg)
+
+![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-collab.svg)
+
+팀원들이 각자 관심 있는 분석에 깊이 들어갈 수 있었던 것은, 앞 단계와 숫자를 한 기준으로 묶어 두었기 때문이다. 다음 프로젝트에서는 <span class="kw">이 표본으로 몇 %의 효과까지 측정할 수 있는지(감지 한계)를 업무 계획 단계에서 먼저 계산해</span> 의사결정자와 합의하고, 첫 실험의 결과를 대시보드에서 바로 추적하는 단계까지 설계하겠다.
+
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-oneline.svg)
 
 이 분석을 우리 조직의 문제에 적용해 보고 싶거나, 분석 방법과 숫자 검증 과정이 궁금하면 [네이버 블로그 글](https://blog.naver.com/kxetra/224524165149)에 댓글로 남겨 주세요.
+
+📊 [대시보드] [쿠폰 캠페인 효과 분석 프로젝트 대시보드](https://kxetra.github.io/dashboards/coupon-campaign/)
 
 📂 [DATA] [dunnhumby, The Complete Journey](https://www.dunnhumby.com/source-files/) (공개 데이터, 사용자 가이드 2023년판), 이용 조건은 원문 페이지 안내를 따름
 
