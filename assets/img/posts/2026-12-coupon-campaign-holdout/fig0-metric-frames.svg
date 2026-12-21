@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T06:03:53.634830</dc:date>
+    <dc:date>2026-12-21T06:17:23.991955</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 32.4 27 32.4 39.96
 L 32.4 234.75 
 Q 32.4 247.71 45.36 247.71 
 z
-" clip-path="url(#pdf38eeaa9b)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#paaf01ad745)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 249.885 247.71 
@@ -53,7 +53,7 @@ Q 236.925 27 236.925 39.96
 L 236.925 234.75 
 Q 236.925 247.71 249.885 247.71 
 z
-" clip-path="url(#pdf38eeaa9b)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#paaf01ad745)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 454.41 247.71 
@@ -66,7 +66,7 @@ Q 441.45 27 441.45 39.96
 L 441.45 234.75 
 Q 441.45 247.71 454.41 247.71 
 z
-" clip-path="url(#pdf38eeaa9b)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#paaf01ad745)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 658.935 247.71 
@@ -79,7 +79,7 @@ Q 645.975 27 645.975 39.96
 L 645.975 234.75 
 Q 645.975 247.71 658.935 247.71 
 z
-" clip-path="url(#pdf38eeaa9b)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#paaf01ad745)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 북극성 지표 -->
@@ -4928,7 +4928,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pdf38eeaa9b">
+  <clipPath id="paaf01ad745">
    <rect x="0" y="0" width="864" height="301.71"/>
   </clipPath>
  </defs>

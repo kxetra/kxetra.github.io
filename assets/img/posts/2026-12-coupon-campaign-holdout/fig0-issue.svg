@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T06:03:54.002969</dc:date>
+    <dc:date>2026-12-21T06:17:24.465967</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 32.4 61.05 32.4 74.01
 L 32.4 217.065 
 Q 32.4 230.025 45.36 230.025 
 z
-" clip-path="url(#p11338d6d32)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p6bdaa2e52b)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 318.06 230.025 
@@ -53,7 +53,7 @@ Q 305.1 61.05 305.1 74.01
 L 305.1 217.065 
 Q 305.1 230.025 318.06 230.025 
 z
-" clip-path="url(#p11338d6d32)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p6bdaa2e52b)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 590.76 230.025 
@@ -66,7 +66,7 @@ Q 577.8 61.05 577.8 74.01
 L 577.8 217.065 
 Q 577.8 230.025 590.76 230.025 
 z
-" clip-path="url(#p11338d6d32)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p6bdaa2e52b)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 45.36 405.2 
@@ -79,7 +79,7 @@ Q 32.4 248.925 32.4 261.885
 L 32.4 392.24 
 Q 32.4 405.2 45.36 405.2 
 z
-" clip-path="url(#p11338d6d32)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p6bdaa2e52b)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 318.06 405.2 
@@ -92,7 +92,7 @@ Q 305.1 248.925 305.1 261.885
 L 305.1 392.24 
 Q 305.1 405.2 318.06 405.2 
 z
-" clip-path="url(#p11338d6d32)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p6bdaa2e52b)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 590.76 405.2 
@@ -105,7 +105,7 @@ Q 577.8 248.925 577.8 261.885
 L 577.8 392.24 
 Q 577.8 405.2 590.76 405.2 
 z
-" clip-path="url(#p11338d6d32)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p6bdaa2e52b)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 미래형 트리에서 가장 먼저 할 일은 발송 전에 200~300가구를 무작위로 빼 두는 것이다 -->
@@ -5742,7 +5742,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p11338d6d32">
+  <clipPath id="p6bdaa2e52b">
    <rect x="0" y="0" width="864" height="459.2"/>
   </clipPath>
  </defs>

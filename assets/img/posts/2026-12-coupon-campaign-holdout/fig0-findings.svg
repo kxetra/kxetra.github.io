@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T06:03:55.462821</dc:date>
+    <dc:date>2026-12-21T06:17:26.062684</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 32.4 27 32.4 39.96
 L 32.4 301.75 
 Q 32.4 314.71 45.36 314.71 
 z
-" clip-path="url(#p9c113fd316)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p4513bbf5cd)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 53.46 306.61 
@@ -53,7 +53,7 @@ Q 40.5 242.85 40.5 255.81
 L 40.5 293.65 
 Q 40.5 306.61 53.46 306.61 
 z
-" clip-path="url(#p9c113fd316)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p4513bbf5cd)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 249.885 314.71 
@@ -66,7 +66,7 @@ Q 236.925 27 236.925 39.96
 L 236.925 301.75 
 Q 236.925 314.71 249.885 314.71 
 z
-" clip-path="url(#p9c113fd316)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p4513bbf5cd)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 257.985 306.61 
@@ -79,7 +79,7 @@ Q 245.025 242.85 245.025 255.81
 L 245.025 293.65 
 Q 245.025 306.61 257.985 306.61 
 z
-" clip-path="url(#p9c113fd316)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p4513bbf5cd)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 454.41 314.71 
@@ -92,7 +92,7 @@ Q 441.45 27 441.45 39.96
 L 441.45 301.75 
 Q 441.45 314.71 454.41 314.71 
 z
-" clip-path="url(#p9c113fd316)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p4513bbf5cd)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 462.51 306.61 
@@ -105,7 +105,7 @@ Q 449.55 221.77 449.55 234.73
 L 449.55 293.65 
 Q 449.55 306.61 462.51 306.61 
 z
-" clip-path="url(#p9c113fd316)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p4513bbf5cd)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 658.935 314.71 
@@ -118,7 +118,7 @@ Q 645.975 27 645.975 39.96
 L 645.975 301.75 
 Q 645.975 314.71 658.935 314.71 
 z
-" clip-path="url(#p9c113fd316)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p4513bbf5cd)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 667.035 306.61 
@@ -131,7 +131,7 @@ Q 654.075 242.85 654.075 255.81
 L 654.075 293.65 
 Q 654.075 306.61 667.035 306.61 
 z
-" clip-path="url(#p9c113fd316)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p4513bbf5cd)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 25개 캠페인 모두 -->
@@ -3528,7 +3528,7 @@ z
     </g>
    </g>
    <g id="text_19">
-    <!-- ±8.9% -->
+    <!-- ±8.93% -->
     <g style="fill: #1e1a2b" transform="translate(460.35 88.095) scale(0.165 -0.165)">
      <defs>
       <path id="NotoSansCJKkr-Bold-6f" d="M 5472 2931 
@@ -3620,7 +3620,8 @@ z
      <use xlink:href="#NotoSansCJKkr-Bold-19" transform="translate(100 0)"/>
      <use xlink:href="#NotoSansCJKkr-Bold-f" transform="translate(159 0)"/>
      <use xlink:href="#NotoSansCJKkr-Bold-1a" transform="translate(191.5 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-6" transform="translate(250.5 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-14" transform="translate(250.5 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-6" transform="translate(309.5 0)"/>
     </g>
    </g>
    <g id="text_20">
@@ -5344,7 +5345,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p9c113fd316">
+  <clipPath id="p4513bbf5cd">
    <rect x="0" y="0" width="864" height="368.71"/>
   </clipPath>
  </defs>

@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T06:03:56.352103</dc:date>
+    <dc:date>2026-12-21T06:17:27.013190</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 32.4 84.3 32.4 97.26
 L 32.4 185.455 
 Q 32.4 198.415 45.36 198.415 
 z
-" clip-path="url(#p71a8cd4fcb)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p18251cf1cd)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 318.06 198.415 
@@ -53,7 +53,7 @@ Q 305.1 84.3 305.1 97.26
 L 305.1 185.455 
 Q 305.1 198.415 318.06 198.415 
 z
-" clip-path="url(#p71a8cd4fcb)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p18251cf1cd)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 590.76 198.415 
@@ -66,7 +66,7 @@ Q 577.8 84.3 577.8 97.26
 L 577.8 185.455 
 Q 577.8 198.415 590.76 198.415 
 z
-" clip-path="url(#p71a8cd4fcb)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p18251cf1cd)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 45.36 373.59 
@@ -79,7 +79,7 @@ Q 32.4 217.315 32.4 230.275
 L 32.4 360.63 
 Q 32.4 373.59 45.36 373.59 
 z
-" clip-path="url(#p71a8cd4fcb)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p18251cf1cd)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 318.06 373.59 
@@ -92,7 +92,7 @@ Q 305.1 217.315 305.1 230.275
 L 305.1 360.63 
 Q 305.1 373.59 318.06 373.59 
 z
-" clip-path="url(#p71a8cd4fcb)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p18251cf1cd)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 590.76 373.59 
@@ -105,7 +105,7 @@ Q 577.8 217.315 577.8 230.275
 L 577.8 360.63 
 Q 577.8 373.59 590.76 373.59 
 z
-" clip-path="url(#p71a8cd4fcb)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p18251cf1cd)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 쿠폰 캠페인 효과가 약하게 나온 분석은 끝이 아니라 운영 방식에 대한 진단이다. 누가 쿠폰을 받았는지는 데이터가, -->
@@ -5202,7 +5202,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p71a8cd4fcb">
+  <clipPath id="p18251cf1cd">
    <rect x="0" y="0" width="864" height="427.59"/>
   </clipPath>
  </defs>

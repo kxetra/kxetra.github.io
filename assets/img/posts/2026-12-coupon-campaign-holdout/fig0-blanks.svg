@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T06:03:53.824510</dc:date>
+    <dc:date>2026-12-21T06:17:24.207058</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 32.4 115.25 32.4 128.21
 L 32.4 237.485 
 Q 32.4 250.445 45.36 250.445 
 z
-" clip-path="url(#pd146179c63)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pf06895348a)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 208.98 250.445 
@@ -53,7 +53,7 @@ Q 196.02 115.25 196.02 128.21
 L 196.02 237.485 
 Q 196.02 250.445 208.98 250.445 
 z
-" clip-path="url(#pd146179c63)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pf06895348a)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 372.6 250.445 
@@ -66,7 +66,7 @@ Q 359.64 115.25 359.64 128.21
 L 359.64 237.485 
 Q 359.64 250.445 372.6 250.445 
 z
-" clip-path="url(#pd146179c63)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pf06895348a)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 536.22 250.445 
@@ -79,7 +79,7 @@ Q 523.26 115.25 523.26 128.21
 L 523.26 237.485 
 Q 523.26 250.445 536.22 250.445 
 z
-" clip-path="url(#pd146179c63)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pf06895348a)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 699.84 250.445 
@@ -92,7 +92,7 @@ Q 686.88 115.25 686.88 128.21
 L 686.88 237.485 
 Q 686.88 250.445 699.84 250.445 
 z
-" clip-path="url(#pd146179c63)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pf06895348a)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 45.36 483.29 
@@ -105,7 +105,7 @@ Q 32.4 308.395 32.4 321.355
 L 32.4 470.33 
 Q 32.4 483.29 45.36 483.29 
 z
-" clip-path="url(#pd146179c63)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pf06895348a)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 318.06 483.29 
@@ -118,7 +118,7 @@ Q 305.1 308.395 305.1 321.355
 L 305.1 470.33 
 Q 305.1 483.29 318.06 483.29 
 z
-" clip-path="url(#pd146179c63)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pf06895348a)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 590.76 483.29 
@@ -131,7 +131,7 @@ Q 577.8 308.395 577.8 321.355
 L 577.8 470.33 
 Q 577.8 483.29 590.76 483.29 
 z
-" clip-path="url(#pd146179c63)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pf06895348a)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 598.86 475.19 
@@ -144,7 +144,7 @@ Q 585.9 411.43 585.9 424.39
 L 585.9 462.23 
 Q 585.9 475.19 598.86 475.19 
 z
-" clip-path="url(#pd146179c63)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pf06895348a)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 단골 2,500가구의 고정 표본이라 새 고객과 첫 구매가 없고, 원가·실행비·추천 기록도 없다. 빈칸을 지우지 않은 -->
@@ -4781,7 +4781,7 @@ z
     </g>
    </g>
    <g id="text_23">
-    <!-- −2.5% -->
+    <!-- −2.52% -->
     <g style="fill: #4b2c8a" transform="translate(324 379.93) scale(0.21 -0.21)">
      <defs>
       <path id="NotoSansCJKkr-Bold-33f" d="M 250 2061 
@@ -4829,7 +4829,8 @@ z
      <use xlink:href="#NotoSansCJKkr-Bold-13" transform="translate(59 0)"/>
      <use xlink:href="#NotoSansCJKkr-Bold-f" transform="translate(118 0)"/>
      <use xlink:href="#NotoSansCJKkr-Bold-16" transform="translate(150.5 0)"/>
-     <use xlink:href="#NotoSansCJKkr-Bold-6" transform="translate(209.5 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-13" transform="translate(209.5 0)"/>
+     <use xlink:href="#NotoSansCJKkr-Bold-6" transform="translate(268.5 0)"/>
     </g>
    </g>
    <g id="text_24">
@@ -5346,7 +5347,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pd146179c63">
+  <clipPath id="pf06895348a">
    <rect x="0" y="0" width="864" height="537.29"/>
   </clipPath>
  </defs>

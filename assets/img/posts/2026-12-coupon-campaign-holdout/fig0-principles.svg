@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T06:03:52.817090</dc:date>
+    <dc:date>2026-12-21T06:17:23.081825</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 32.4 27 32.4 39.96
 L 32.4 273.255 
 Q 32.4 286.215 45.36 286.215 
 z
-" clip-path="url(#p09c0c89395)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pb1ca3011f4)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 318.06 286.215 
@@ -53,7 +53,7 @@ Q 305.1 27 305.1 39.96
 L 305.1 273.255 
 Q 305.1 286.215 318.06 286.215 
 z
-" clip-path="url(#p09c0c89395)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pb1ca3011f4)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 590.76 286.215 
@@ -66,7 +66,7 @@ Q 577.8 27 577.8 39.96
 L 577.8 273.255 
 Q 577.8 286.215 590.76 286.215 
 z
-" clip-path="url(#p09c0c89395)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pb1ca3011f4)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 598.86 278.115 
@@ -79,7 +79,7 @@ Q 585.9 193.275 585.9 206.235
 L 585.9 265.155 
 Q 585.9 278.115 598.86 278.115 
 z
-" clip-path="url(#p09c0c89395)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pb1ca3011f4)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 1. 사람이 고른 고객 -->
@@ -4368,7 +4368,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p09c0c89395">
+  <clipPath id="pb1ca3011f4">
    <rect x="0" y="0" width="864" height="340.215"/>
   </clipPath>
  </defs>
