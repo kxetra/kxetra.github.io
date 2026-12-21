@@ -1,7 +1,7 @@
 ---
 title: "[아이펠 데이터 인텔리전스 부트캠프] 쿠폰 캠페인 효과 데이터 분석 프로젝트 회고"
 date: 2026-12-20 00:00:00 +0900
-categories: [데이터 인텔리전스, 캠페인 분석]
+categories: [프로젝트, 데이터 인텔리전스]
 tags: [쿠폰캠페인, 캠페인효과분석, 마케팅분석, CRM, 이중차분, 홀드아웃, 무작위비교, AB테스트, 지표설계, 이슈트리, 데이터분석, 데이터분석가, 의사결정, PM, 프로젝트관리, 데이터인텔리전스, 아이펠, AIFFEL, 모두의연구소, 아이펠데이터인텔리전스, 데이터인텔리전스부트캠프, 부트캠프, 프로젝트회고, 경력확장]
 image:
   path: /assets/img/posts/2026-12-coupon-campaign-holdout/fig0-exec.png
@@ -154,7 +154,7 @@ description: 쿠폰을 보낸 뒤 매출이 올랐다면 그것은 쿠폰 덕분
 
 궁금한 점이 있다면 [네이버 블로그 글](https://blog.naver.com/kxetra/224524165149)에 비밀 댓글로 남겨주세요.
 
-📊 [대시보드] [쿠폰 캠페인 효과 분석 프로젝트 대시보드](https://kxetra.github.io/dashboards/coupon-campaign/)
+📊 [대시보드] [쿠폰 캠페인 효과 분석 프로젝트 대시보드](/portfolio/coupon-campaign/)
 
 📂 [DATA] [dunnhumby, The Complete Journey](https://www.dunnhumby.com/source-files/) (공개 데이터, 사용자 가이드 2023년판), 이용 조건은 원문 페이지 안내를 따름
 
