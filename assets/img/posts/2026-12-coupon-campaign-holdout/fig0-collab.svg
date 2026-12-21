@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T07:41:50.533755</dc:date>
+    <dc:date>2026-12-21T08:57:34.849242</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 32.4 123.3 32.4 136.26
 L 32.4 328.95 
 Q 32.4 341.91 45.36 341.91 
 z
-" clip-path="url(#p8fdb3d4f70)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p51414078a4)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 318.06 341.91 
@@ -53,7 +53,7 @@ Q 305.1 123.3 305.1 136.26
 L 305.1 328.95 
 Q 305.1 341.91 318.06 341.91 
 z
-" clip-path="url(#p8fdb3d4f70)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p51414078a4)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 590.76 341.91 
@@ -66,7 +66,7 @@ Q 577.8 123.3 577.8 136.26
 L 577.8 328.95 
 Q 577.8 341.91 590.76 341.91 
 z
-" clip-path="url(#p8fdb3d4f70)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p51414078a4)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 45.36 614.87 
@@ -79,7 +79,7 @@ Q 32.4 401.81 32.4 414.77
 L 32.4 601.91 
 Q 32.4 614.87 45.36 614.87 
 z
-" clip-path="url(#p8fdb3d4f70)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p51414078a4)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 318.06 614.87 
@@ -92,7 +92,7 @@ Q 305.1 401.81 305.1 414.77
 L 305.1 601.91 
 Q 305.1 614.87 318.06 614.87 
 z
-" clip-path="url(#p8fdb3d4f70)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p51414078a4)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 590.76 614.87 
@@ -105,7 +105,7 @@ Q 577.8 401.81 577.8 414.77
 L 577.8 601.91 
 Q 577.8 614.87 590.76 614.87 
 z
-" clip-path="url(#p8fdb3d4f70)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p51414078a4)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 함께 일한 방식과, 막혔을 때 팀장이 한 일 -->
@@ -6809,7 +6809,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p8fdb3d4f70">
+  <clipPath id="p51414078a4">
    <rect x="0" y="0" width="864" height="658.07"/>
   </clipPath>
  </defs>

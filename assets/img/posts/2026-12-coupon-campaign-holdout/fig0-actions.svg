@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T07:41:48.204935</dc:date>
+    <dc:date>2026-12-21T08:57:32.949419</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 32.4 185.1 32.4 198.06
 L 32.4 417.25 
 Q 32.4 430.21 45.36 430.21 
 z
-" clip-path="url(#p67a5c3317f)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p2b996de801)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 318.06 430.21 
@@ -53,7 +53,7 @@ Q 305.1 185.1 305.1 198.06
 L 305.1 417.25 
 Q 305.1 430.21 318.06 430.21 
 z
-" clip-path="url(#p67a5c3317f)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p2b996de801)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 590.76 430.21 
@@ -66,7 +66,7 @@ Q 577.8 185.1 577.8 198.06
 L 577.8 417.25 
 Q 577.8 430.21 590.76 430.21 
 z
-" clip-path="url(#p67a5c3317f)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p2b996de801)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 45.36 606.94 
@@ -79,7 +79,7 @@ Q 32.4 457.21 32.4 470.17
 L 32.4 593.98 
 Q 32.4 606.94 45.36 606.94 
 z
-" clip-path="url(#p67a5c3317f)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p2b996de801)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 454.41 606.94 
@@ -92,7 +92,7 @@ Q 441.45 457.21 441.45 470.17
 L 441.45 593.98 
 Q 441.45 606.94 454.41 606.94 
 z
-" clip-path="url(#p67a5c3317f)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p2b996de801)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 다음 캠페인에서 해 볼 일 3가지 -->
@@ -6099,7 +6099,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p67a5c3317f">
+  <clipPath id="p2b996de801">
    <rect x="0" y="0" width="864" height="650.14"/>
   </clipPath>
  </defs>

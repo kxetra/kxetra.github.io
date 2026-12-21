@@ -56,7 +56,7 @@ description: 쿠폰 캠페인 효과를 확정할 수 없다는 결과를 다음
 
 분석 과정과 숫자는 [「[아이펠 데이터 인텔리전스 부트캠프] 쿠폰 캠페인 효과 데이터 분석 프로젝트 회고」](/posts/coupon-campaign-holdout/)에 정리했다.
 
-팀을 이끌며 같은 고민을 하고 있다면, 어떤 점이 궁금한지 [네이버 블로그](https://blog.naver.com/kxetra)에 댓글로 남겨 주세요.
+궁금한 점이 있다면 [네이버 블로그](https://blog.naver.com/kxetra)에 비밀 댓글로 남겨주세요.
 
 📂 [DATA] dunnhumby, The Complete Journey (공개 데이터, 사용자 가이드 2023년판), 이용 조건은 원문 페이지 안내를 따름
 

@@ -152,7 +152,7 @@ description: 쿠폰을 보낸 뒤 매출이 올랐다면 그것은 쿠폰 덕분
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-oneline.svg)
 
-이 분석을 우리 조직의 문제에 적용해 보고 싶거나, 분석 방법과 숫자 검증 과정이 궁금하면 [네이버 블로그 글](https://blog.naver.com/kxetra/224524165149)에 댓글로 남겨 주세요.
+궁금한 점이 있다면 [네이버 블로그 글](https://blog.naver.com/kxetra/224524165149)에 비밀 댓글로 남겨주세요.
 
 📊 [대시보드] [쿠폰 캠페인 효과 분석 프로젝트 대시보드](https://kxetra.github.io/dashboards/coupon-campaign/)
 

@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T07:16:29.669913</dc:date>
+    <dc:date>2026-12-21T08:57:37.770846</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 270 126.36 270 131.76
 L 270 149.04 
 Q 270 154.44 275.4 154.44 
 z
-" clip-path="url(#p0dae1985b7)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-linejoin: miter"/>
+" clip-path="url(#pcefd7797ee)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 275.4 204.12 
@@ -53,7 +53,7 @@ Q 270 176.04 270 181.44
 L 270 198.72 
 Q 270 204.12 275.4 204.12 
 z
-" clip-path="url(#p0dae1985b7)" style="fill: #6e4fb3; stroke: #6e4fb3; stroke-linejoin: miter"/>
+" clip-path="url(#pcefd7797ee)" style="fill: #6e4fb3; stroke: #6e4fb3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 275.4 253.8 
@@ -66,7 +66,7 @@ Q 270 225.72 270 231.12
 L 270 248.4 
 Q 270 253.8 275.4 253.8 
 z
-" clip-path="url(#p0dae1985b7)" style="fill: #6e4fb3; stroke: #6e4fb3; stroke-linejoin: miter"/>
+" clip-path="url(#pcefd7797ee)" style="fill: #6e4fb3; stroke: #6e4fb3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 275.4 303.48 
@@ -79,7 +79,7 @@ Q 270 275.4 270 280.8
 L 270 298.08 
 Q 270 303.48 275.4 303.48 
 z
-" clip-path="url(#p0dae1985b7)" style="fill: #6e4fb3; stroke: #6e4fb3; stroke-linejoin: miter"/>
+" clip-path="url(#pcefd7797ee)" style="fill: #6e4fb3; stroke: #6e4fb3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 275.4 353.16 
@@ -92,7 +92,7 @@ Q 270 325.08 270 330.48
 L 270 347.76 
 Q 270 353.16 275.4 353.16 
 z
-" clip-path="url(#p0dae1985b7)" style="fill: #a9a4b8; stroke: #a9a4b8; stroke-linejoin: miter"/>
+" clip-path="url(#pcefd7797ee)" style="fill: #a9a4b8; stroke: #a9a4b8; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 20%에게만 보낼 때 잡는 쿠폰 사용 -->
@@ -3174,7 +3174,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p0dae1985b7">
+  <clipPath id="pcefd7797ee">
    <rect x="0" y="0" width="864" height="388.8"/>
   </clipPath>
  </defs>
