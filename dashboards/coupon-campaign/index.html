@@ -80,7 +80,6 @@ footer{font-size:12.5px;color:var(--g);padding:10px 16px 30px;max-width:1200px;m
 <nav role="tablist">
   <button role="tab" aria-selected="true" data-tab="sum">요약 · 경영진과 마케팅</button>
   <button role="tab" aria-selected="false" data-tab="det">자세히 · 데이터 분석가</button>
-  <button role="tab" aria-selected="false" data-tab="des">설계와 점검</button>
   <button role="tab" aria-selected="false" data-tab="team">팀 대시보드(제출본)</button>
 </nav>
 <main>
@@ -210,20 +209,6 @@ footer{font-size:12.5px;color:var(--g);padding:10px 16px 30px;max-width:1200px;m
   <div class="card"><div class="ctl">지표는 요약 화면 그림 1에서 고른 지표를 따른다</div><div class="tw" id="fullTable"></div></div>
 </section>
 
-<section class="tab" id="des" hidden>
-  <div class="ask">이 화면을 어떻게 설계하고 무엇으로 점검했나<small>대시보드 설계 문서의 결정, 흔한 실수 점검표, 정직성 점검, 숫자 파일 구조</small></div>
-  <div class="band"><b>세 줄</b><span>목표와의 연결 · 독자 · 주장</span></div>
-  <div class="card"><p style="margin:0"><b>목표와의 연결</b> 조직이 자기 문제를 정확히 인식하도록 돕는 일이다. "효과 없음"으로 읽힌 결과를 "측정할 수 없게 보냈다"로 바로잡고, 마케팅팀이 다음에 할 일을 정한다.<br><b>독자</b> 마케팅·CRM 책임자와 경영진(요약 화면), 데이터 분석가(자세히 화면), 채용 담당자와 협업자(설계와 점검).<br><b>주장</b> 쿠폰 캠페인 효과를 재려면 보내는 방식부터 바꿔야 한다.</p></div>
-  <div class="band"><b>설계 문서의 결정</b><span>누가 보고 무엇을 결정하나에서 출발했다</span></div>
-  <div class="card tw"><table id="design"></table></div>
-  <div class="band"><b>흔한 실수 점검표</b><span>다 만든 뒤 한 줄씩 확인했다</span></div>
-  <div class="card tw"><table id="few"></table></div>
-  <div class="band"><b>정직성 점검</b><span>그림마다 축, 차트 종류, 표본, 색, 출처를 확인했다</span></div>
-  <div class="card tw"><table id="honest"></table></div>
-  <div class="band"><b>숫자 파일 구조</b><span>숫자와 결론 문장은 숫자 파일에서만 나온다</span></div>
-  <div class="card"><svg id="flow"></svg>
-  <p style="font-size:13px;margin:6px 0 0">이 화면은 숫자를 새로 계산하지 않는다. 판정 집계, 맞춤 곡선, 최소 검출 효과 곡선, 누적 이득, 결론 문장은 모두 계산 단계가 결과 파일에서 계산해 화면이 읽는 숫자 파일에 담는다. 같은 스크립트가 글의 숫자(1/25, ±8.9%, 25/25, 9.9%, 13.6%, 64%, k 92, R² 0.58)와 맞는지 assert로 대조한다.</p></div>
-</section>
 
 <section class="tab" id="team" hidden>
   <p style="font-size:13px">팀이 제출한 대시보드 원본이다(팀원 이름은 익명 처리). 4명 팀에서 작성자는 팀장(PM)을 맡았다.</p>
@@ -490,59 +475,6 @@ function drawTable(){
     rows.map(r=>`<tr${r.c===S.sel?' style="background:#E3DCF3"':''}><td>${r.c}</td><td>${r.type}</td><td>${r.weeks}</td><td class="n">${r.nt}</td><td class="n">${r.nc}</td><td class="n">${f1(r.e)}</td><td class="n">${f1(r.lo)} ~ ${f1(r.hi)}</td><td class="n">${f1(r.plo)} ~ ${f1(r.phi)}</td><td class="n">±${r.dl.toFixed(1)}</td><td>${r.verdict}</td></tr>`).join("")}</table>`;
 }
 
-// ───────────── 설계와 점검 표 ─────────────
-const T = (id, head, rows) => $(id).innerHTML = `<tr>${head.map(h=>`<th>${h}</th>`).join("")}</tr>` + rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("");
-T("design", ["설계 질문", "결정", "이유"], [
-  ["누가 보고 무엇을 결정하나", "마케팅·CRM 책임자가 다음 분기 쿠폰을 어떻게 보낼지 정한다", "쿠폰 예산의 크기보다 보내는 방식이 결과를 바꾸기 때문"],
-  ["언제, 얼마나 오래 보나", "분기 계획 회의 전에 5분", "그래서 요약 화면에는 결론, 숫자 6개, 근거 3개, 결정만 둔다"],
-  ["처음 몇 초 안에 알아야 할 것", "25개 중 1개, ±8.9%, 200가구", "왼쪽 위 결론과 첫 줄 숫자 카드에 둔다"],
-  ["무엇과 비교하나", "성공 기준 3개, 무작위 배정 때의 기대치, 지금 방식의 13.6%, 무작위 선택의 20%", "비교 기준이 없는 숫자는 좋고 나쁨을 알 수 없다"],
-  ["어떤 순서, 어떤 차트", "요약 → 원인(포레스트·덤벨) → 행동(계산기·이득 곡선) → 원본 표", "질문이 차트를 정한다: 효과 크기와 구간은 포레스트, 두 값 비교는 덤벨, 규모 시나리오와 선택 효율은 선"],
-  ["두 부류가 함께 보나", "요약 화면과 자세히 화면을 나눴다", "경영진은 결정을, 분석가는 근거의 강도를 본다"],
-  ["인터랙션", "지표 선택, 캠페인 교차 강조, 툴팁(값·구간·가구 수), 계산기 슬라이더, 상위 비율 슬라이더", "설계 질문에 답하는 것만 넣었다"],
-  ["뺀 것", "주간 추이 차트, 캠페인 유형별 분해", "이번 결정에 쓰이지 않는다(글 본문에 있다)"],
-  ["화면은 언제 다시 만드나", "틀은 고정하고 숫자와 결론 문장만 숫자 파일로 바꾼다", "같은 질문을 캠페인마다 다시 보고, 같은 자리에서 비교해야 한다"],
-  ["데이터가 비거나 적을 때", "받은 가구가 30 미만인 캠페인은 판정하지 않고 표시만 한다", "적은 표본의 숫자는 크게 흔들린다"],
-]);
-T("few", ["흔한 실수", "이 화면", "결과"], [
-  ["한 화면을 넘는다", "요약 화면은 결론·숫자·근거 3개·결정으로 줄이고 나머지는 자세히 화면으로 옮겼다", "<span class='ok'>통과</span>"],
-  ["비교 기준이 없다", "숫자 카드 6개 모두 비교 기준과 차이를 함께 둔다", "<span class='ok'>통과</span>"],
-  ["너무 자세하다", "비율은 소수 한 자리, 정확한 값은 툴팁과 원본 표로", "<span class='ok'>통과</span>"],
-  ["질문에 맞지 않는 차트", "설계 문서의 질문마다 차트 하나", "<span class='ok'>통과</span>"],
-  ["단조로울까 봐 종류를 바꾼다", "같은 종류의 질문은 같은 차트", "<span class='ok'>통과</span>"],
-  ["0이 아닌 축의 막대", "막대(판정 분포)와 덤벨의 축은 0부터, 포레스트는 0을 기준선으로 표시", "<span class='ok'>통과</span>"],
-  ["모든 것을 강조", "그림마다 강조는 한 곳(효과 있음, 고른 캠페인)", "<span class='ok'>통과</span>"],
-  ["장식", "3D, 그림자, 배경 그림 없음", "<span class='ok'>통과</span>"],
-  ["색을 잘못 또는 많이 쓴다", "딥 바이올렛 단계와 진한 회색만. 판정은 색과 글자(▲▼), 모양(빈 원)을 함께 쓴다", "<span class='ok'>통과</span>"],
-  ["글자가 겹친다", "모든 그림을 데스크톱 폭과 휴대폰 폭(400px)에서 열어 겹침을 확인했다", "<span class='ok'>통과</span>"],
-]);
-T("honest", ["그림", "축 기준", "차트 종류와 질문", "표본", "색", "출처·시점"], [
-  ["1 포레스트", "0 기준선, 감지 한계 띠", "효과 크기와 불확실성", "가구 수는 툴팁, 30 미만 제외 명시", "판정을 색과 모양으로", "부제와 출처 줄"],
-  ["2 덤벨", "0부터", "두 집단의 출발선 비교", "툴팁", "두 단계", "기준 구간 17~32주"],
-  ["3 계산기", "0부터", "규모별 시나리오(선)", "1,077가구 전체", "선 하나 + 기준 회색", "식과 KP 값은 숫자 파일"],
-  ["4 누적 이득", "0~100%", "선택 효율(선)", "2,298쌍", "선 하나 + 무작위 회색", "시험 캠페인 18~25"],
-  ["5 하이라이트 표", "해당 없음", "판정 125칸", "판정한 25개만", "판정을 색과 글자로", "공식 실행"],
-  ["6 산점도", "0부터", "규모와 감지 한계의 관계", "점 크기 = 비교 가구 수", "고른 캠페인만 진하게", "R² 함께"],
-  ["7 보정 곡선", "0부터, 같은 눈금", "예측과 실제", "분위마다 가구 수", "과대 예측만 진하게", "시험 캠페인"],
-  ["8 강건성", "0 기준선, 막대 0부터", "방법별 추정 비교", "짝 사례 9개 명시", "효과만 진하게", "추가 확인(판정에는 쓰지 않음)"],
-]);
-// 숫자 파일 구조 그림
-function drawFlow(){
-  // 12-20 22시: 좁은 화면(휴대폰)에서는 상자를 세로로 쌓아 글자가 상자 밖으로 나가거나 겹치지 않게 한다
-  const W = wid("flow", 900), narrow = W < 640;
-  const box = [["결과 파일","분석 1~5"], ["계산 단계","계산과 대조"], ["숫자 파일","화면용 숫자"], ["화면","그리기만"]];
-  const bw = narrow ? W : (W-3*28)/4, bh = 56, gap = narrow ? 26 : 28;
-  const H = narrow ? 4*bh + 3*gap + 52 : 120, svg = clear($("flow"), W, H);
-  box.forEach(([a,b],i) => { const x = narrow ? 0 : i*(bw+gap), y = narrow ? i*(bh+gap) : 12;
-    el("rect", {x:x+1, y, width:bw-2, height:bh, rx:8, fill: i===2?C.v7:"#fff", stroke:C.v7, "stroke-width":1.5}, svg);
-    txt(svg, x+bw/2, y+24, a, {"text-anchor":"middle", "font-size":12, "font-weight":800, fill: i===2?"#fff":C.ink});
-    txt(svg, x+bw/2, y+42, b, {"text-anchor":"middle", "font-size":11.5, fill: i===2?"#fff":C.g});
-    if (i<3) { if (narrow) { const cx = W/2, y1 = y+bh+3; el("line", {x1:cx, x2:cx, y1, y2:y1+gap-9, stroke:C.v7, "stroke-width":2}, svg); el("path", {d:`M${cx-5},${y1+gap-9} L${cx},${y1+gap-4} L${cx+5},${y1+gap-9}Z`, fill:C.v7}, svg); }
-      else { el("line", {x1:x+bw+3, x2:x+bw+gap-6, y1:40, y2:40, stroke:C.v7, "stroke-width":2}, svg); el("path", {d:`M${x+bw+gap-6},35 L${x+bw+gap-1},40 L${x+bw+gap-6},45Z`, fill:C.v7}, svg); } } });
-  const note = "새 실행 결과가 오면 스크립트만 다시 돌린다. 화면 틀(차트 종류·순서·색)은 그대로다.";
-  if (narrow) { txt(svg, 0, H-26, "새 실행 결과가 오면 스크립트만 다시 돌린다.", {fill:C.g}); txt(svg, 0, H-8, "화면 틀(차트 종류·순서·색)은 그대로다.", {fill:C.g}); }
-  else txt(svg, 0, 100, note, {fill:C.g}); }
-
 // ───────────── 탭 ─────────────
 document.querySelector("nav").onclick = e => { const t = e.target.dataset.tab; if (!t) return;
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab===t));
@@ -553,7 +485,7 @@ document.querySelector("nav").onclick = e => { const t = e.target.dataset.tab; i
 const drawAll = () => { const vis = id => !$(id).closest("section.tab").hidden;
   if (vis("forest")) { drawForest(); drawDumb(); drawMDE(); drawGains(); }
   if (vis("heat")) { drawHeat(); drawScatter(); drawCalib(); drawRobust(); drawTable(); }
-  if (vis("flow")) drawFlow(); };
+  };
 drawAll();
 let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(drawAll, 150); });
 </script>
