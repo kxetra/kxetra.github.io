@@ -6,7 +6,7 @@ tags: [프로젝트팀장, 프로젝트관리, PM, 분석설계, 품질관리, �
 description: 효과가 확인되지 않은 분석 결과를 유통사의 다음 캠페인 설계로 바꾼 과정. 4명 분석 팀의 프로젝트 팀장이 어떤 기준을 세우고, 어떤 결정을 왜 내렸고, 위기를 어떻게 넘었는지 정리한 업무 기록이다.
 ---
 
-<style>.post-content .kw{color:#5B21B6;font-weight:500}[data-mode=dark] .post-content .kw{color:#C4B5FD}.post-content small{display:block;color:#6E6E7C;font-size:.86em;line-height:1.6;margin:.2em 0 .9em}.post-content small b{color:#6E6E7C;font-weight:700}</style>
+<style>article .kw{color:#5B21B6;font-weight:500}[data-mode=dark] article .kw{color:#C4B5FD}article small{display:block;color:#6E6E7C;font-size:.86em;line-height:1.6;margin:.2em 0 .9em}article small b{color:#6E6E7C;font-weight:700}</style>
 > **핵심:** 4명 분석 팀의 <span class="kw">프로젝트 팀장</span>은 분석 절차를 끝까지 지키고, 모든 단계를 직접 분석하고 검증했다. 분석 결과가 "쿠폰 캠페인의 효과를 확정할 수 없다"로 나왔을 때, 팀장은 그 결과를 <span class="kw">유통사의 쿠폰 발송 방식에 대한 진단</span>으로 바꾸고, 다음 캠페인부터 쿠폰 캠페인 효과를 측정할 수 있는 <span class="kw">발송 설계</span>를 처방으로 제시했다.
 {: .prompt-tip }
 

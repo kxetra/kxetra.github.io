@@ -9,7 +9,7 @@ image:
 description: 쿠폰 캠페인의 효과가 보이지 않을 때, 그것은 쿠폰이 약하다는 뜻일 수도 있지만 쿠폰을 보낸 방식이 효과를 측정할 수 없게 만들었다는 뜻일 수도 있다. 공개 장보기 데이터로 지표 설계부터 이슈 트리, 판정, 다음 캠페인의 실험 설계까지 따라간다.
 ---
 
-<style>.post-content .kw{color:#5B21B6;font-weight:500}[data-mode=dark] .post-content .kw{color:#C4B5FD}.post-content small{display:block;color:#6E6E7C;font-size:.86em;line-height:1.6;margin:.2em 0 .9em}.post-content small b{color:#6E6E7C;font-weight:700}</style>
+<style>article .kw{color:#5B21B6;font-weight:500}[data-mode=dark] article .kw{color:#C4B5FD}article small{display:block;color:#6E6E7C;font-size:.86em;line-height:1.6;margin:.2em 0 .9em}article small b{color:#6E6E7C;font-weight:700}</style>
 **결론 한 줄:** 분석팀이 쿠폰 캠페인의 효과를 확정하지 못한 까닭은 쿠폰이 아니라 회사가 <span class="kw">쿠폰을 보내는 방식</span>에 있고, 마케팅팀이 다음 캠페인 발송 전에 일부 고객을 <span class="kw">무작위로 빼 두</span>기만 하면 분석팀은 쿠폰 캠페인 효과를 측정할 수 있다.
 
 ## 쿠폰을 보냈는데 매출이 올랐다면, 그것은 쿠폰 덕분일까
