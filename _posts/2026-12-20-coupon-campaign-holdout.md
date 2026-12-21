@@ -18,6 +18,8 @@ description: 쿠폰을 보낸 뒤 매출이 올랐다면 그것은 쿠폰 덕분
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-exec.svg)
 
+결론은 이렇다. <span class="kw">지금처럼 보내는 쿠폰 캠페인은 효과를 측정할 수 없는 구조이고, 다음 분기부터 발송 명단에서 200~300가구만 무작위로 빼 두면 추가 집행비 없이 8.55~9.86%의 매출 변화까지 측정할 수 있다</span>.
+
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-opening.svg)
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-role.svg)
@@ -120,6 +122,12 @@ description: 쿠폰을 보낸 뒤 매출이 올랐다면 그것은 쿠폰 덕분
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-actions.svg)
 
+세 가지 일은 모두 <span class="kw">캠페인을 기획하는 단계에서 성과를 어떻게 잴지 먼저 정하는 일</span>이다. 교육 사업에서도 과정을 설계할 때 평가 계획을 함께 세워야 끝난 뒤 성과를 말할 수 있다. 쿠폰 캠페인도 발송 명단을 정하는 순간에 측정 설계가 끝나 있어야 한다.
+
+이 결론은 광고·프로모션 효과 측정에 관한 업계 연구와 같은 쪽을 가리킨다. <span class="kw">관찰 데이터로는 효과를 가리기 어렵고, 무작위 비교군을 두는 것이 가장 확실한 방법</span>이라는 점이다.
+
+![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-bench.svg)
+
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-b8.svg)
 
 발송 전에 몇 가구를 빼 두면 쿠폰 캠페인 효과를 얼마만큼 측정할 수 있는지 계산했다. <span class="kw">200가구면 9.86%, 300가구면 8.55%</span>까지 측정할 수 있다. 지난 규모로는 13.61%까지만 측정할 수 있었다.
@@ -138,6 +146,14 @@ description: 쿠폰을 보낸 뒤 매출이 올랐다면 그것은 쿠폰 덕분
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-experiment.svg)
 
+홀드아웃을 제안하면 반대가 나온다. 영업·재무, 제조사, 마케팅이 내놓을 가장 강한 반론을 적고 데이터로 답했다. <span class="kw">300가구를 빼 두어 잃을 수 있는 매출은 주당 최대 약 1,498달러이고, 그 대가로 캠페인마다 효과를 숫자로 얻는다</span>.
+
+![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-objection.svg)
+
+이 내용을 어느 캠페인에나 쓸 수 있는 점검표로 묶었다. <span class="kw">다섯 질문 가운데 하나라도 '아니다'면 그 캠페인은 효과를 측정할 수 없다</span>.
+
+![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-tool.svg)
+
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-b9.svg)
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-next.svg)
@@ -149,6 +165,10 @@ description: 쿠폰을 보낸 뒤 매출이 올랐다면 그것은 쿠폰 덕분
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-collab.svg)
 
 팀원들이 각자 관심 있는 분석에 깊이 들어갈 수 있었던 것은, 앞 단계와 숫자를 한 기준으로 묶어 두었기 때문이다. 다음 프로젝트에서는 <span class="kw">이 표본으로 몇 %의 효과까지 측정할 수 있는지(감지 한계)를 업무 계획 단계에서 먼저 계산해</span> 의사결정자와 합의하고, 첫 실험의 결과를 대시보드에서 바로 추적하는 단계까지 설계하겠다.
+
+이 분석이 쿠폰 한 가지를 넘어 남기는 원리는 이렇다. <span class="kw">받을 사람을 회사가 골라 보내는 개입은, 보내기 전에 무작위로 빼 두지 않으면 효과를 측정할 수 없다</span>.
+
+![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-principle.svg)
 
 ![](/assets/img/posts/2026-12-coupon-campaign-holdout/fig0-oneline.svg)
 
