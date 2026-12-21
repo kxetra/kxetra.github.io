@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T06:30:34.415405</dc:date>
+    <dc:date>2026-12-21T06:52:32.882113</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 32.4 174.75 32.4 187.71
 L 32.4 296.985 
 Q 32.4 309.945 45.36 309.945 
 z
-" clip-path="url(#p9bbc8f2000)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe952214f4a)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 208.98 309.945 
@@ -53,7 +53,7 @@ Q 196.02 174.75 196.02 187.71
 L 196.02 296.985 
 Q 196.02 309.945 208.98 309.945 
 z
-" clip-path="url(#p9bbc8f2000)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe952214f4a)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 372.6 309.945 
@@ -66,7 +66,7 @@ Q 359.64 174.75 359.64 187.71
 L 359.64 296.985 
 Q 359.64 309.945 372.6 309.945 
 z
-" clip-path="url(#p9bbc8f2000)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe952214f4a)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 536.22 309.945 
@@ -79,7 +79,7 @@ Q 523.26 174.75 523.26 187.71
 L 523.26 296.985 
 Q 523.26 309.945 536.22 309.945 
 z
-" clip-path="url(#p9bbc8f2000)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe952214f4a)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 699.84 309.945 
@@ -92,7 +92,7 @@ Q 686.88 174.75 686.88 187.71
 L 686.88 296.985 
 Q 686.88 309.945 699.84 309.945 
 z
-" clip-path="url(#p9bbc8f2000)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe952214f4a)" style="fill: #ffffff; stroke: #c9c2de; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 45.36 542.79 
@@ -105,7 +105,7 @@ Q 32.4 367.895 32.4 380.855
 L 32.4 529.83 
 Q 32.4 542.79 45.36 542.79 
 z
-" clip-path="url(#p9bbc8f2000)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe952214f4a)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 318.06 542.79 
@@ -118,7 +118,7 @@ Q 305.1 367.895 305.1 380.855
 L 305.1 529.83 
 Q 305.1 542.79 318.06 542.79 
 z
-" clip-path="url(#p9bbc8f2000)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe952214f4a)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 590.76 542.79 
@@ -131,7 +131,7 @@ Q 577.8 367.895 577.8 380.855
 L 577.8 529.83 
 Q 577.8 542.79 590.76 542.79 
 z
-" clip-path="url(#p9bbc8f2000)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe952214f4a)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 598.86 534.69 
@@ -144,7 +144,7 @@ Q 585.9 470.93 585.9 483.89
 L 585.9 521.73 
 Q 585.9 534.69 598.86 534.69 
 z
-" clip-path="url(#p9bbc8f2000)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe952214f4a)" style="fill: #4b2c8a; stroke: #4b2c8a; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 측정할 수 없는 칸 5개와, 단순 비교의 경고등 -->
@@ -5516,7 +5516,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p9bbc8f2000">
+  <clipPath id="pe952214f4a">
    <rect x="0" y="0" width="864" height="585.99"/>
   </clipPath>
  </defs>

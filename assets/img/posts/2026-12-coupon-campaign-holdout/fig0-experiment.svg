@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T06:29:58.092155</dc:date>
+    <dc:date>2026-12-21T06:52:35.429645</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 32.4 151.5 32.4 164.46
 L 32.4 273.735 
 Q 32.4 286.695 45.36 286.695 
 z
-" clip-path="url(#p38a2fed10b)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p13ff364393)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 318.06 286.695 
@@ -53,7 +53,7 @@ Q 305.1 151.5 305.1 164.46
 L 305.1 273.735 
 Q 305.1 286.695 318.06 286.695 
 z
-" clip-path="url(#p38a2fed10b)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p13ff364393)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 590.76 286.695 
@@ -66,7 +66,7 @@ Q 577.8 151.5 577.8 164.46
 L 577.8 273.735 
 Q 577.8 286.695 590.76 286.695 
 z
-" clip-path="url(#p38a2fed10b)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p13ff364393)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 45.36 540.92 
@@ -79,7 +79,7 @@ Q 32.4 344.645 32.4 357.605
 L 32.4 527.96 
 Q 32.4 540.92 45.36 540.92 
 z
-" clip-path="url(#p38a2fed10b)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p13ff364393)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 249.885 540.92 
@@ -92,7 +92,7 @@ Q 236.925 344.645 236.925 357.605
 L 236.925 527.96 
 Q 236.925 540.92 249.885 540.92 
 z
-" clip-path="url(#p38a2fed10b)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p13ff364393)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 454.41 540.92 
@@ -105,7 +105,7 @@ Q 441.45 344.645 441.45 357.605
 L 441.45 527.96 
 Q 441.45 540.92 454.41 540.92 
 z
-" clip-path="url(#p38a2fed10b)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p13ff364393)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 658.935 540.92 
@@ -118,7 +118,7 @@ Q 645.975 344.645 645.975 357.605
 L 645.975 527.96 
 Q 645.975 540.92 658.935 540.92 
 z
-" clip-path="url(#p38a2fed10b)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p13ff364393)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 무작위로 빼 두면 달라지는 것과, 미리 나눠 둘 측정 지표 4종류 -->
@@ -5664,7 +5664,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p38a2fed10b">
+  <clipPath id="p13ff364393">
    <rect x="0" y="0" width="864" height="584.12"/>
   </clipPath>
  </defs>

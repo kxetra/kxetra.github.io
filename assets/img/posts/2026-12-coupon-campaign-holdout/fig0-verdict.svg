@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T06:29:56.607023</dc:date>
+    <dc:date>2026-12-21T06:52:34.015303</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 32.4 86.5 32.4 99.46
 L 32.4 264.79 
 Q 32.4 277.75 45.36 277.75 
 z
-" clip-path="url(#p3b289b0e7c)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p9f801f0ec3)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 249.885 277.75 
@@ -53,7 +53,7 @@ Q 236.925 86.5 236.925 99.46
 L 236.925 264.79 
 Q 236.925 277.75 249.885 277.75 
 z
-" clip-path="url(#p3b289b0e7c)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p9f801f0ec3)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 454.41 277.75 
@@ -66,7 +66,7 @@ Q 441.45 86.5 441.45 99.46
 L 441.45 264.79 
 Q 441.45 277.75 454.41 277.75 
 z
-" clip-path="url(#p3b289b0e7c)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p9f801f0ec3)" style="fill: #e3dcf3; stroke: #e3dcf3; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 658.935 277.75 
@@ -79,7 +79,7 @@ Q 645.975 86.5 645.975 99.46
 L 645.975 264.79 
 Q 645.975 277.75 658.935 277.75 
 z
-" clip-path="url(#p3b289b0e7c)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p9f801f0ec3)" style="fill: #2e1a5c; stroke: #2e1a5c; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 캠페인 하나하나를 펼쳐 보면 더 분명하다 -->
@@ -3155,7 +3155,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p3b289b0e7c">
+  <clipPath id="p9f801f0ec3">
    <rect x="0" y="0" width="864" height="320.95"/>
   </clipPath>
  </defs>
